@@ -40,6 +40,7 @@ public sealed class ChilledLeves : IDalamudPlugin
     {
         P = this;
         ECommonsMain.Init(pi, P, ECommons.Module.DalamudReflector, ECommons.Module.ObjectFunctions);
+        Loc.Init(pi);
         new ECommons.Schedulers.TickScheduler(Load);
     }
 
@@ -75,14 +76,7 @@ public sealed class ChilledLeves : IDalamudPlugin
         {
             workListUi.IsOpen = true;
         };
-        EzCmd.Add("/chilledleves", OnCommand, """
-            Open plugin interface
-            /chilledleves add [leveID] [amount] - adds the leveID/amount to worklist
-            /chilledleves clear - clears the worklist 
-            /chilledleves start | stop - starts/stops the turnin process
-            /chilledleves s|settings - Opens the worklist menu
-            /leveitalone - alias
-            """);
+        EzCmd.Add("/chilledleves", OnCommand, Loc.T("Open plugin interface\n/chilledleves add [leveID] [amount] - adds the leveID/amount to worklist\n/chilledleves clear - clears the worklist \n/chilledleves start | stop - starts/stops the turnin process\n/chilledleves s|settings - Opens the worklist menu\n/leveitalone - alias"));
         EzCmd.Add("/leveitalone", OnCommand);
         Svc.Framework.Update += Tick;
     }
@@ -104,6 +98,7 @@ public sealed class ChilledLeves : IDalamudPlugin
         Safe(() => Svc.Framework.Update -= Tick);
         Safe(() => Svc.PluginInterface.UiBuilder.Draw -= windowSystem.Draw);
         ECommonsMain.Dispose();
+        Loc.Dispose();
         Safe(TextAdvancedManager.UnlockTA);
         Safe(YesAlreadyManager.Unlock);
     }

@@ -125,7 +125,7 @@ namespace ChilledLeves.Ui
             float leftPanelWidth = Math.Max(220, textLineHeight * 14);
             ImGui.SetColumnWidth(0, leftPanelWidth);
 
-            HeaderText("Controls");
+            HeaderText(Loc.T("Controls"));
             ImGui.NextColumn();
 
             // Middle panel header - dynamically sized based on font metrics
@@ -134,17 +134,17 @@ namespace ChilledLeves.Ui
             string ShowingCount = "";
             if (C.OnlyFavorites)
             {
-                ShowingCount = $"Showing: {C.FavoriteLeves.Count} out of {LeveDictionary.Count}";
+                ShowingCount = Loc.F("Showing: {0} out of {1}", C.FavoriteLeves.Count, LeveDictionary.Count);
             }
             else
             {
-                ShowingCount = $"Showing: {VisibleLeves.Count} out of {LeveDictionary.Count}";
+                ShowingCount = Loc.F("Showing: {0} out of {1}", VisibleLeves.Count, LeveDictionary.Count);
             }
             HeaderText(ShowingCount);
             ImGui.NextColumn();
 
             // Right panel header
-            HeaderText("Selected Leve Details");
+            HeaderText(Loc.T("Selected Leve Details"));
             ImGui.NextColumn();
 
             // Reset columns in order to begin actual panel content
@@ -164,7 +164,7 @@ namespace ChilledLeves.Ui
                     if (!HasPlugin("vnavmesh"))
                     {
                         // Check if button is clicked
-                        if (ImGui.Button(buttonText, new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
+                        if (ImGui.Button(Loc.T(buttonText), new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
                         {
                             ImGui.SetClipboardText("https://puni.sh/api/repository/veyn");
                             buttonText = "Copied to Clipboard";
@@ -174,7 +174,7 @@ namespace ChilledLeves.Ui
                         if (ImGui.IsItemHovered())
                         {
                             ImGui.BeginTooltip();
-                            ImGui.Text("Press the button to copy the repo to your clipboard");
+                            ImGui.Text(Loc.T("Press the button to copy the repo to your clipboard"));
                             ImGui.EndTooltip();
                         }
 
@@ -186,7 +186,7 @@ namespace ChilledLeves.Ui
                     }
                     else if (HasPlugin("vnavmesh"))
                     {
-                        if (ImGui.Button("Start", new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
+                        if (ImGui.Button(Loc.T("Start"), new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
                         {
                             SchedulerMain.WorkListMode = true;
                             SchedulerMain.EnablePlugin();
@@ -195,18 +195,18 @@ namespace ChilledLeves.Ui
                 }
                 using (ImRaii.Disabled(!SchedulerMain.AreWeTicking))
                 {
-                    if (ImGui.Button("Stop", new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
+                    if (ImGui.Button(Loc.T("Stop"), new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
                     {
                         SchedulerMain.DisablePlugin();
                     }
                 }
 
                 // Two extra plugin UI toggles: Worklist and Gathering Grind.
-                if (ImGui.Button("Open Worklist", new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
+                if (ImGui.Button(Loc.T("Open Worklist"), new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
                 {
                     P.workListUi.IsOpen = !P.workListUi.IsOpen;
                 }
-                if (ImGui.Button("Open Priority Leve Grind", new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
+                if (ImGui.Button(Loc.T("Open Priority Leve Grind"), new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
                 {
                     P.gatherModeUi.IsOpen = !P.gatherModeUi.IsOpen;
                 }
@@ -216,7 +216,7 @@ namespace ChilledLeves.Ui
                 ImGui.Spacing();
 
                 bool useIceTheme = C.UseIceTheme;
-                if (ImGui.Checkbox("Use Ice Theme", ref useIceTheme))
+                if (ImGui.Checkbox(Loc.T("Use Ice Theme"), ref useIceTheme))
                 {
                     C.UseIceTheme = useIceTheme;
                     C.Save();
@@ -226,11 +226,11 @@ namespace ChilledLeves.Ui
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("Toggle between custom ice theme and Dalamud's default theme");
+                    ImGui.Text(Loc.T("Toggle between custom ice theme and Dalamud's default theme"));
                     ImGui.EndTooltip();
                 }
                 bool RapidImport = C.RapidImport;
-                if (ImGui.Checkbox("Rapid Import Leves", ref RapidImport))
+                if (ImGui.Checkbox(Loc.T("Rapid Import Leves"), ref RapidImport))
                 {
                     C.RapidImport = RapidImport;
                     C.Save();
@@ -240,11 +240,11 @@ namespace ChilledLeves.Ui
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("When you left click a leve, will immediately add it to your worklist");
-                    ImGui.Text("While this is disabled, you can also double click to add a leve as well!");
+                    ImGui.Text(Loc.T("When you left click a leve, will immediately add it to your worklist"));
+                    ImGui.Text(Loc.T("While this is disabled, you can also double click to add a leve as well!"));
                     ImGui.EndTooltip();
                 }
-                if (ImGui.Button("Alert Settings", new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
+                if (ImGui.Button(Loc.T("Alert Settings"), new Vector2(ImGui.GetContentRegionAvail().X, textLineHeight * 1.5f)))
                 {
                     P.alertSettings.IsOpen = true;
                 }
@@ -252,17 +252,17 @@ namespace ChilledLeves.Ui
                 ImGui.Spacing();
                 ImGui.Spacing();
 
-                HeaderText("Filter Leves");
+                HeaderText(Loc.T("Filter Leves"));
                 ImGui.Separator();
 
                 ImGui.Spacing();
-                BodyText("Filter Options");
+                BodyText(Loc.T("Filter Options"));
                 ImGui.Spacing();
 
                 #region Favorites Checkbox
 
                 bool showFavorites = C.OnlyFavorites;
-                if (ImGui.Checkbox("Show Favorites Only", ref showFavorites))
+                if (ImGui.Checkbox(Loc.T("Show Favorites Only"), ref showFavorites))
                 {
                     C.OnlyFavorites = showFavorites;
                     if (showFavorites)
@@ -274,7 +274,7 @@ namespace ChilledLeves.Ui
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("Show only leves marked as favorites");
+                    ImGui.Text(Loc.T("Show only leves marked as favorites"));
                     ImGui.EndTooltip();
                 }
 
@@ -283,7 +283,7 @@ namespace ChilledLeves.Ui
                 #region Show Completed
                 int completeFilter = (int)C.CompleteFilter;
                 bool showCompleted = completeFilter == 1;
-                if (ImGui.Checkbox("Show Completed Only", ref showCompleted))
+                if (ImGui.Checkbox(Loc.T("Show Completed Only"), ref showCompleted))
                 {
                     C.CompleteFilter = showCompleted ? 1u : 0u;
                     if (showCompleted)
@@ -297,7 +297,7 @@ namespace ChilledLeves.Ui
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("Show only completed leves");
+                    ImGui.Text(Loc.T("Show only completed leves"));
                     ImGui.EndTooltip();
                 }
 
@@ -306,7 +306,7 @@ namespace ChilledLeves.Ui
                 #region Show Incomplete
 
                 bool showIncomplete = completeFilter == 2;
-                if (ImGui.Checkbox("Show Incomplete Only", ref showIncomplete))
+                if (ImGui.Checkbox(Loc.T("Show Incomplete Only"), ref showIncomplete))
                 {
                     C.CompleteFilter = showIncomplete ? 2u : 0u;
                     if (showIncomplete)
@@ -320,7 +320,7 @@ namespace ChilledLeves.Ui
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("Show only incomplete leves");
+                    ImGui.Text(Loc.T("Show only incomplete leves"));
                     ImGui.EndTooltip();
                 }
 
@@ -330,7 +330,7 @@ namespace ChilledLeves.Ui
 
                 // Reset all filters button
                 ImGui.Spacing();
-                if (ImGui.Button("Reset All Filters", new Vector2(ImGui.GetContentRegionAvail().X * 0.9f, 0)))
+                if (ImGui.Button(Loc.T("Reset All Filters"), new Vector2(ImGui.GetContentRegionAvail().X * 0.9f, 0)))
                 {
                     C.OnlyFavorites = false;
                     C.CompleteFilter = 0;
@@ -358,7 +358,7 @@ namespace ChilledLeves.Ui
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("Clear all active filters");
+                    ImGui.Text(Loc.T("Clear all active filters"));
                     ImGui.EndTooltip();
                 }
 
@@ -368,12 +368,12 @@ namespace ChilledLeves.Ui
 
                 #region Job Filters
 
-                HeaderText("Job Filters");
+                HeaderText(Loc.T("Job Filters"));
                 ImGui.Separator();
 
                 // Crafters
                 ImGui.Spacing();
-                BodyText("Crafters:");
+                BodyText(Loc.T("Crafters:"));
                 ImGui.Spacing();
 
                 float iconSize = 32;
@@ -383,48 +383,48 @@ namespace ChilledLeves.Ui
                 ImGui.SetCursorPosX(startX);
 
                 // Row 1: CRP, BSM, ARM, GSM
-                DrawJobToggle(5, ref C.ShowCarpenter, "Carpenter", usingIceTheme);
+                DrawJobToggle(5, ref C.ShowCarpenter, Loc.T("Carpenter"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobToggle(6, ref C.ShowBlacksmith, "Blacksmith", usingIceTheme);
+                DrawJobToggle(6, ref C.ShowBlacksmith, Loc.T("Blacksmith"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobToggle(7, ref C.ShowArmorer, "Armorer", usingIceTheme);
+                DrawJobToggle(7, ref C.ShowArmorer, Loc.T("Armorer"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobToggle(8, ref C.ShowGoldsmith, "Goldsmith", usingIceTheme);
+                DrawJobToggle(8, ref C.ShowGoldsmith, Loc.T("Goldsmith"), usingIceTheme);
 
                 ImGui.SetCursorPosX(startX);
 
                 // Row 2: LTW, WVR, ALC, CUL
-                DrawJobToggle(9, ref C.ShowLeatherworker, "Leatherworker", usingIceTheme);
+                DrawJobToggle(9, ref C.ShowLeatherworker, Loc.T("Leatherworker"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobToggle(10, ref C.ShowWeaver, "Weaver", usingIceTheme);
+                DrawJobToggle(10, ref C.ShowWeaver, Loc.T("Weaver"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobToggle(11, ref C.ShowAlchemist, "Alchemist", usingIceTheme);
+                DrawJobToggle(11, ref C.ShowAlchemist, Loc.T("Alchemist"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobToggle(12, ref C.ShowCulinarian, "Culinarian", usingIceTheme);
+                DrawJobToggle(12, ref C.ShowCulinarian, Loc.T("Culinarian"), usingIceTheme);
 
                 // Gatherers
                 ImGui.Spacing();
-                BodyText("Gatherers:");
+                BodyText(Loc.T("Gatherers:"));
                 ImGui.Spacing();
 
                 ImGui.SetCursorPosX(startX);
-                DrawJobToggle(4, ref C.ShowFisher, "Fisher", usingIceTheme);
+                DrawJobToggle(4, ref C.ShowFisher, Loc.T("Fisher"), usingIceTheme);
                 ImGui.SameLine(0, iconSpacing);
                 bool tempDisable = false;
 
-                DrawJobDisable(2, ref tempDisable, "Miner", usingIceTheme);
+                DrawJobDisable(2, ref tempDisable, Loc.T("Miner"), usingIceTheme);
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("These aren't supported yet, but will be in a future update!");
+                    ImGui.Text(Loc.T("These aren't supported yet, but will be in a future update!"));
                     ImGui.EndTooltip();
                 }
                 ImGui.SameLine(0, iconSpacing);
-                DrawJobDisable(3, ref tempDisable, "Botanist", usingIceTheme);
+                DrawJobDisable(3, ref tempDisable, Loc.T("Botanist"), usingIceTheme);
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("These aren't supported yet, but will be in a future update!");
+                    ImGui.Text(Loc.T("These aren't supported yet, but will be in a future update!"));
                     ImGui.EndTooltip();
                 }
 
@@ -436,7 +436,7 @@ namespace ChilledLeves.Ui
                 ImGui.Spacing();
                 ImGui.Spacing();
 
-                ImGui.Text("Additional Filters");
+                ImGui.Text(Loc.T("Additional Filters"));
 
                 ImGui.Separator();
                 ImGui.Spacing();
@@ -453,8 +453,8 @@ namespace ChilledLeves.Ui
                     ImGui.TableSetColumnIndex(0);
                     // Level filter
                     ImGui.AlignTextToFramePadding();
-                    ImGui.Text("Level:");
-                    FilterSize1 = Math.Max(ImGui.CalcTextSize("Level:").X, FilterSize1);
+                    ImGui.Text(Loc.T("Level:"));
+                    FilterSize1 = Math.Max(ImGui.CalcTextSize(Loc.T("Level:")).X, FilterSize1);
 
                     ImGui.TableNextColumn();
                     var level = C.LevelFilter > 0 ? C.LevelFilter.ToString() : "";
@@ -471,8 +471,8 @@ namespace ChilledLeves.Ui
                     // Name filter
                     ImGui.TableSetColumnIndex(0);
                     ImGui.AlignTextToFramePadding();
-                    ImGui.Text("Name:");
-                    FilterSize1 = Math.Max(ImGui.CalcTextSize("Name:").X, FilterSize1);
+                    ImGui.Text(Loc.T("Name:"));
+                    FilterSize1 = Math.Max(ImGui.CalcTextSize(Loc.T("Name:")).X, FilterSize1);
 
                     ImGui.TableNextColumn();
 
@@ -595,20 +595,20 @@ namespace ChilledLeves.Ui
                     {
                         ImGui.SetClipboardText(LeveDictionary[leve].LeveName);
                     }
-                    ImGui.TextDisabled($"LeveID: {leve}");
+                    ImGui.TextDisabled(Loc.F("LeveID: {0}", leve));
                     ImGui.Separator();
 
                     // Rewards section
-                    ImGui.Text("Rewards");
+                    ImGui.Text(Loc.T("Rewards"));
 
                     ImGui.BeginTable("reward_table", 2, ImGuiTableFlags.SizingFixedFit);
                     ImGui.TableNextColumn();
-                    ImGui.Text("EXP Reward:");
+                    ImGui.Text(Loc.T("EXP Reward:"));
                     ImGui.TableNextColumn();
                     ImGui.Text($"{LeveDictionary[leve].ExpReward:N0}");
                     ImGui.TableNextRow();
                     ImGui.TableNextColumn();
-                    ImGui.Text("Gil Reward:");
+                    ImGui.Text(Loc.T("Gil Reward:"));
                     ImGui.TableNextColumn();
                     ImGui.Text($"{LeveDictionary[leve].GilReward:N0} ± 5%");
                     ImGui.EndTable();
@@ -616,20 +616,20 @@ namespace ChilledLeves.Ui
                     ImGui.Separator();
 
                     // Location
-                    ImGui.Text("Location");
+                    ImGui.Text(Loc.T("Location"));
 
                     var vendorId = LeveDictionary[leve].LeveVendorID;
                     var startZoneId = LeveNPCDict[vendorId].ZoneID;
 
                     ImGui.BeginTable("location_table", 2, ImGuiTableFlags.SizingFixedFit);
                     ImGui.TableNextColumn();
-                    ImGui.Text("Starting Zone:");
+                    ImGui.Text(Loc.T("Starting Zone:"));
                     ImGui.TableNextColumn();
                     ImGui.Text($"{ZoneName(startZoneId)}");
                     ImGui.TableNextRow();
                     ImGui.TableNextColumn();
                     ImGui.AlignTextToFramePadding();
-                    ImGui.Text("NPC:");
+                    ImGui.Text(Loc.T("NPC:"));
                     ImGui.TableNextColumn();
 
                     if (ImGui.Button($"{LeveDictionary[leve].LeveVendorName}###NPC"))
@@ -644,10 +644,10 @@ namespace ChilledLeves.Ui
                     if (CraftFisherJobs.Contains(JobAssignment))
                     {
                         uint turninNPCId = CraftDictionary[leve].LeveTurninVendorID;
-                        string turninName = turninNPCId != 0 ? NPCName(turninNPCId) : "not valid";
+                        string turninName = turninNPCId != 0 ? NPCName(turninNPCId) : Loc.T("not valid");
                         ImGui.TableNextColumn();
                         ImGui.AlignTextToFramePadding();
-                        ImGui.Text("Turnin NPC:");
+                        ImGui.Text(Loc.T("Turnin NPC:"));
                         ImGui.TableNextColumn();
 
                         if (turninNPCId != 0)
@@ -673,11 +673,11 @@ namespace ChilledLeves.Ui
                     ImGui.Separator();
 
                     // Status
-                    HeaderText("Status");
+                    HeaderText(Loc.T("Status"));
 
                     ImGui.BeginTable("status_table", 2, ImGuiTableFlags.SizingFixedFit);
                     ImGui.TableNextColumn();
-                    ImGui.Text("Is Complete:");
+                    ImGui.Text(Loc.T("Is Complete:"));
                     ImGui.TableNextColumn();
                     if (IsComplete(leve))
                     {
@@ -695,9 +695,9 @@ namespace ChilledLeves.Ui
                     {
                         ImGui.TableNextRow();
                         ImGui.TableNextColumn();
-                        ImGui.Text("Quest Status:");
+                        ImGui.Text(Loc.T("Quest Status:"));
                         ImGui.TableNextColumn();
-                        ImGui.TextColored(new Vector4(0.0f, 0.8f, 0.2f, 1.0f), "Accepted");
+                        ImGui.TextColored(new Vector4(0.0f, 0.8f, 0.2f, 1.0f), Loc.T("Accepted"));
                     }
                     ImGui.EndTable();
 
@@ -705,7 +705,7 @@ namespace ChilledLeves.Ui
                     if (CraftFisherJobs.Contains(JobAssignment))
                     {
                         ImGui.Separator();
-                        HeaderText("Required Items");
+                        HeaderText(Loc.T("Required Items"));
 
                         ImGui.BeginChild("###ItemInfo", new Vector2(ImGui.GetContentRegionAvail().X, 50), true);
 
@@ -729,7 +729,7 @@ namespace ChilledLeves.Ui
                     ImGui.PushID((int)leve);
 
                     // Favorite add/remove
-                    if (ImGui.Button(C.FavoriteLeves.Contains(leve) ? "Remove from Favorites" : "Add to Favorites",
+                    if (ImGui.Button(C.FavoriteLeves.Contains(leve) ? Loc.T("Remove from Favorites") : Loc.T("Add to Favorites"),
                                      new Vector2(ImGui.GetContentRegionAvail().X, 0)))
                     {
                         if (C.FavoriteLeves.Contains(leve))
@@ -757,7 +757,7 @@ namespace ChilledLeves.Ui
                     { */
                     if (C.workList.Any(e => e.LeveID == leve))
                     {
-                        if (ImGui.Button("Remove from WorkList", new Vector2(ImGui.GetContentRegionAvail().X, 0)))
+                        if (ImGui.Button(Loc.T("Remove from WorkList"), new Vector2(ImGui.GetContentRegionAvail().X, 0)))
                         {
                             C.workList.RemoveAll(e => e.LeveID == leve);
                             C.Save();
@@ -765,7 +765,7 @@ namespace ChilledLeves.Ui
                     }
                     else
                     {
-                        if (ImGui.Button("Add to WorkList", new Vector2(ImGui.GetContentRegionAvail().X, 0)))
+                        if (ImGui.Button(Loc.T("Add to WorkList"), new Vector2(ImGui.GetContentRegionAvail().X, 0)))
                         {
                             C.workList.Add(new LeveEntry { LeveID = leve, InputValue = 1 });
                             C.Save();
@@ -846,19 +846,19 @@ namespace ChilledLeves.Ui
                     // If none is selected
                     float centerY = ImGui.GetWindowHeight() * 0.4f;
                     ImGui.SetCursorPosY(centerY);
-                    float textWidth = ImGui.CalcTextSize("No Leve Selected").X;
+                    float textWidth = ImGui.CalcTextSize(Loc.T("No Leve Selected")).X;
                     ImGui.SetCursorPosX((ImGui.GetWindowWidth() - textWidth) * 0.5f);
                     if (usingIceTheme)
                     {
-                        ImGui.TextColored(new Vector4(0.7f, 0.85f, 1.0f, 0.7f), "No Leve Selected");
+                        ImGui.TextColored(new Vector4(0.7f, 0.85f, 1.0f, 0.7f), Loc.T("No Leve Selected"));
                     }
                     else
                     {
-                        ImGui.TextDisabled("No Leve Selected");
+                        ImGui.TextDisabled(Loc.T("No Leve Selected"));
                     }
                     ImGui.Spacing();
                     ImGui.Spacing();
-                    string hintText = "Select a leve from the list to view details";
+                    string hintText = Loc.T("Select a leve from the list to view details");
                     float hintWidth = ImGui.CalcTextSize(hintText).X;
                     ImGui.SetCursorPosX((ImGui.GetWindowWidth() - hintWidth) * 0.5f);
                     ImGui.TextDisabled(hintText);
@@ -955,8 +955,8 @@ namespace ChilledLeves.Ui
             if (ImGui.IsItemHovered())
             {
                 ImGui.BeginTooltip();
-                ImGui.Text($"{tooltip} Leves");
-                ImGui.Text($"Showing: {state}");
+                ImGui.Text(Loc.F("{0} Leves", tooltip));
+                ImGui.Text(Loc.F("Showing: {0}", state));
                 ImGui.EndTooltip();
             }
 
@@ -1065,8 +1065,8 @@ namespace ChilledLeves.Ui
             if (ImGui.IsItemHovered())
             {
                 ImGui.BeginTooltip();
-                ImGui.Text($"{tooltip} Leves");
-                ImGui.Text($"Showing: {state}");
+                ImGui.Text(Loc.F("{0} Leves", tooltip));
+                ImGui.Text(Loc.F("Showing: {0}", state));
                 ImGui.EndTooltip();
             }
         }
@@ -1169,8 +1169,8 @@ namespace ChilledLeves.Ui
             );
 
             // Add allowances information centered in the header
-            string allowancesText = $"Allowances: {Allowances}/100";
-            string nextText = $"Next in: {NextAllowances:hh':'mm':'ss}";
+            string allowancesText = Loc.F("Allowances: {0}/100", Allowances);
+            string nextText = Loc.F("Next in: {0:hh':'mm':'ss}", NextAllowances);
             string sepText = " | ";
 
             // Calculate text dimensions

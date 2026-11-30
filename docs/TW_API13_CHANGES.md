@@ -10,7 +10,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged.
+- Traditional Chinese (Taiwan) interface localization: added `ChilledLeves/Loc.cs` (the home repository's template, with `Loc.F` taking `object?[]` so nullable arguments add no warning), embedded `ChilledLeves/Localization/zh-TW.json` (305 catalog entries) in `ChilledLeves.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and called `Loc.Init` in the plugin constructor and `Loc.Dispose` on dispose. The catalog is active only while Dalamud's `UiLanguage` is `tw` and falls back to English otherwise. Player-facing literals in `ChilledLeves.cs`, `Scheduler/SchedulerMain.cs`, `Scheduler/Tasks/TaskGrabPrioLeve.cs`, `Scheduler/Tasks/TaskLevelChecker.cs`, `Ui/*.cs` (including the debug window), `Utilities/SoundAlert.cs` and `Utilities/Utils.cs` go through `Loc.T`/`Loc.F`; the `/chilledleves` help text became a regular string literal inside `Loc.T`, because the raw literal carried the file's CRLF line breaks and would not match the catalog key. Values the code stores or compares stay English and are translated where they are drawn: the "Run Until" choices (`C.RunUntilSelected`) and the navmesh button text (`buttonText`). Hard-coded: `Punchline` and `Description` in `ChilledLeves/ChilledLeves.json`. The plugin name and the "Priority Leve Grind" mode name stay English; leve, allowance, job and place terms come from the Taiwan sheets.
 
 The reference fork's six commits since the base were reviewed and not ported:
 
@@ -51,6 +51,7 @@ Pending in the Taiwan client:
 - The `SelectString` menu indices for each leve NPC (class choice and leave buttons) select the intended entries.
 - Turning in: `SelectIconString` entries match the `Quest` sheet names, and the HQ confirmation, `JournalResult` and multi-turn-in steps complete.
 - Class change before a leve and the gathering mode loop.
+- With Dalamud's language set to `tw`: the main, worklist, Priority Leve Grind, alert settings, alert popup and debug windows, the `/chilledleves` help in the plugin installer, the chat messages when the level target or all leves are reached, the level-check toast and the allowance chat alert show Traditional Chinese; the "Run Until" combo still selects the right option after a restart; then switch Dalamud to English and check that the same text shows in English (the sound-effect names and window titles, set once, follow after a plugin reload).
 
 ## Rebase policy
 

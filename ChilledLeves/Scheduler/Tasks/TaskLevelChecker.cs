@@ -17,7 +17,7 @@ namespace ChilledLeves.Scheduler.Tasks
             }
             else
             {
-                string errorMessage = "You're not the proper level to do this leve, stopping";
+                string errorMessage = Loc.T("You're not the proper level to do this leve, stopping");
                 Svc.Toasts.ShowError(errorMessage);
                 PluginVerbos(errorMessage);
                 SchedulerMain.DisablePlugin();

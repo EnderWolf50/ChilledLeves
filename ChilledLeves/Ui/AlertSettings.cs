@@ -10,7 +10,7 @@ namespace ChilledLeves.Ui
 {
     internal class AlertSettings : Window
     {
-        public AlertSettings() : base("Chilled Leves Alert Settings ###ChilledLevesAlertSettings")
+        public AlertSettings() : base(Loc.T("Chilled Leves Alert Settings ###ChilledLevesAlertSettings"))
         {
             Flags = ImGuiWindowFlags.None;
 
@@ -42,7 +42,7 @@ namespace ChilledLeves.Ui
                 C.Save();
             }
 
-            if (ImGui.RadioButton("Blacklist", blacklist))
+            if (ImGui.RadioButton(Loc.T("Blacklist"), blacklist))
             {
                 whitelist = false;
                 C.whitelistFeature = whitelist;
@@ -57,11 +57,11 @@ namespace ChilledLeves.Ui
             if (ImGui.IsItemHovered())
             {
                 ImGui.BeginTooltip();
-                ImGui.Text("Will have it alert for all characters except the ones in the blacklist");
+                ImGui.Text(Loc.T("Will have it alert for all characters except the ones in the blacklist"));
                 ImGui.EndTooltip();
             }
 
-            if (ImGui.RadioButton("Whitelist", whitelist))
+            if (ImGui.RadioButton(Loc.T("Whitelist"), whitelist))
             {
                 whitelist = true;
                 C.whitelistFeature = whitelist;
@@ -76,7 +76,7 @@ namespace ChilledLeves.Ui
             if (ImGui.IsItemHovered())
             {
                 ImGui.BeginTooltip();
-                ImGui.Text("Will ONLY alert for the characters in the whitelist");
+                ImGui.Text(Loc.T("Will ONLY alert for the characters in the whitelist"));
                 ImGui.EndTooltip();
             }
 
@@ -84,11 +84,11 @@ namespace ChilledLeves.Ui
 
             string list = "";
             if (blacklist)
-                list = "blacklist";
+                list = Loc.T("blacklist");
             else if (whitelist)
-                list = "whitelist";
+                list = Loc.T("whitelist");
 
-            if (ImGui.Button($"Add character to {list}"))
+            if (ImGui.Button(Loc.F("Add character to {0}", list)))
             {
                 var character = Svc.ClientState.LocalPlayer.Name.ToString();
                 var id = Svc.ClientState.LocalContentId;
@@ -164,7 +164,7 @@ namespace ChilledLeves.Ui
             }
             ImGui.AlignTextToFramePadding();
             ImGui.SameLine();
-            ImGui.Text("Sound Effect");
+            ImGui.Text(Loc.T("Sound Effect"));
             if (PlaySound)
             {
                 ImGui.SameLine();
@@ -188,7 +188,7 @@ namespace ChilledLeves.Ui
                 }
             }
             ImGui.SameLine();
-            ImGui.Text($"Chat Notification");
+            ImGui.Text(Loc.T($"Chat Notification"));
 
             if (ImGui.Checkbox("###ShowAlertWindow", ref ShowWindow))
             {
@@ -199,18 +199,18 @@ namespace ChilledLeves.Ui
                 }
             }
             ImGui.SameLine();
-            ImGui.Text("Show Alert Window");
+            ImGui.Text(Loc.T("Show Alert Window"));
 
             ImGui.Spacing();
 
-            ImGui.Text("Leve Notification Amount");
+            ImGui.Text(Loc.T("Leve Notification Amount"));
             ImGui.SameLine();
             ImGui.TextDisabled("(?)");
             if (ImGui.IsItemHovered())
             {
                 ImGui.BeginTooltip();
-                ImGui.Text("Amount that you want the notification to go off on.");
-                ImGui.Text("Will alert you when your current leves is at or above this amount.");
+                ImGui.Text(Loc.T("Amount that you want the notification to go off on."));
+                ImGui.Text(Loc.T("Will alert you when your current leves is at or above this amount."));
                 ImGui.EndTooltip();
             }
             if (ImGui.SliderInt("###LeveAmount", ref LeveNotificationAmount, 1, 100))

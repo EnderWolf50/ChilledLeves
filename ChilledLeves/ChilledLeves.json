@@ -1,8 +1,8 @@
 {
   "Author": "Ice",
   "Name": "Chilled Leves",
-  "Punchline": "I heard you like your leves on the rocks.",
-  "Description": "A leve helper that lets you select which ones you want to do, and help turn them in for you. YOU NEED NAVMESH INSTALLED AS AN FYI.",
+  "Punchline": "聽說你喜歡加冰的理符任務。",
+  "Description": "理符任務小幫手，讓你選擇想做哪些理符任務，並幫你遞交。順帶一提，你必須安裝 NAVMESH。",
   "ApplicableVersion": "any",
   "Tags": [
     "Leves",

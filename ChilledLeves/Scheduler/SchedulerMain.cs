@@ -296,14 +296,14 @@ namespace ChilledLeves.Scheduler
 
                             if (C.RunUntilSelected == "Lv." && Player.GetUnsyncedLevel(ecomJob) >= C.LevelSliderInput)
                             {
-                                string ChatText = "You have hit the level set, stopping the farming process";
+                                string ChatText = Loc.T("You have hit the level set, stopping the farming process");
                                 PluginVerbos(ChatText);
                                 Svc.Chat.Print(ChatText);
                                 DisablePlugin();
                             }
                             else if (C.RunUntilSelected == "All Leves Complete" && AllCompleted())
                             {
-                                string ChatText = "All leves have been completed on for this class, topping the process";
+                                string ChatText = Loc.T("All leves have been completed on for this class, topping the process");
                                 PluginVerbos(ChatText);
                                 Svc.Chat.Print(ChatText);
                                 DisablePlugin();

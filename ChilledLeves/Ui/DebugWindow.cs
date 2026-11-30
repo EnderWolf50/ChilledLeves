@@ -22,7 +22,7 @@ namespace ChilledLeves.Ui;
 internal class DebugWindow : Window
 {
     public DebugWindow() :
-        base($"Chilled Leves Debug {P.GetType().Assembly.GetName().Version} ###ChilledLevesDebug") //
+        base(Loc.F("Chilled Leves Debug {0} ###ChilledLevesDebug", P.GetType().Assembly.GetName().Version)) //
     {
         Flags = ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoCollapse;
         SizeConstraints = new WindowSizeConstraints
@@ -40,16 +40,16 @@ internal class DebugWindow : Window
     public override void Draw()
     {
         ImGuiEx.EzTabBar("ROR Debug Tabs",
-                ("Main Debug###LeaveItAloneMainDebug", MainDebug, null, true),
-                ("Targeting Debug ###LeveItAloneTargeting", TargetingDebug, null, true),
-                ("Leve Table Debug ###LeveItAloneTable", LeveItAloneTable, null, true),
-                ("NPC Vendor's", TeleportTest, null, true),
-                ("Quest Checker", QuestChecker, null, true),
-                ("Star Test", StarTester, null, true),
-                ("Fish Peeps", FisherTurnin, null, true),
-                ("Leve Vendor Info", LeveVendor, null, true),
-                ("Gathering Debug", GatheringTest, null, true),
-                ("Crafting Debug", CraftingDebug, null, true)
+                (Loc.T("Main Debug###LeaveItAloneMainDebug"), MainDebug, null, true),
+                (Loc.T("Targeting Debug ###LeveItAloneTargeting"), TargetingDebug, null, true),
+                (Loc.T("Leve Table Debug ###LeveItAloneTable"), LeveItAloneTable, null, true),
+                (Loc.T("NPC Vendor's"), TeleportTest, null, true),
+                (Loc.T("Quest Checker"), QuestChecker, null, true),
+                (Loc.T("Star Test"), StarTester, null, true),
+                (Loc.T("Fish Peeps"), FisherTurnin, null, true),
+                (Loc.T("Leve Vendor Info"), LeveVendor, null, true),
+                (Loc.T("Gathering Debug"), GatheringTest, null, true),
+                (Loc.T("Crafting Debug"), CraftingDebug, null, true)
         );
     }
 
@@ -59,8 +59,8 @@ internal class DebugWindow : Window
 
     private void MainDebug()
     {
-        ImGui.Text($"CID: {SoundAlert.CID:X16}");
-        if (ImGui.Button("Copy CID"))
+        ImGui.Text(Loc.F("CID: {0:X16}", SoundAlert.CID));
+        if (ImGui.Button(Loc.T("Copy CID")))
         {
             ImGui.SetClipboardText($"{SoundAlert.CID:X16}");
         }
@@ -74,24 +74,24 @@ internal class DebugWindow : Window
                 ClassID = 42;
         }
 
-        if (ImGui.Button("Class Change"))
+        if (ImGui.Button(Loc.T("Class Change")))
         {
             TaskClassChange.Enqueue((Job)ClassID);
         }
-        ImGui.Text($"Job Exp: {GetJobExp((uint)ClassID)}");
+        ImGui.Text(Loc.F("Job Exp: {0}", GetJobExp((uint)ClassID)));
 
 
-        ImGui.Text($"Miner: {C.ShowMiner}");
-        ImGui.Text($"Botanist: {C.ShowBotanist}"); //
-        ImGui.Text($"Fisher: {C.ShowFisher}");
-        ImGui.Text($"Carpenter: {C.ShowCarpenter}");
-        ImGui.Text($"Blacksmith: {C.ShowBlacksmith}");
-        ImGui.Text($"Armorer: {C.ShowArmorer}");
-        ImGui.Text($"Goldsmith: {C.ShowGoldsmith}");
-        ImGui.Text($"Leatherworker {C.ShowLeatherworker}");
-        ImGui.Text($"Weaver: {C.ShowWeaver}");
-        ImGui.Text($"Alchemist: {C.ShowAlchemist}");
-        ImGui.Text($"Culinarian: {C.ShowCulinarian}");
+        ImGui.Text(Loc.F("Miner: {0}", C.ShowMiner));
+        ImGui.Text(Loc.F("Botanist: {0}", C.ShowBotanist)); //
+        ImGui.Text(Loc.F("Fisher: {0}", C.ShowFisher));
+        ImGui.Text(Loc.F("Carpenter: {0}", C.ShowCarpenter));
+        ImGui.Text(Loc.F("Blacksmith: {0}", C.ShowBlacksmith));
+        ImGui.Text(Loc.F("Armorer: {0}", C.ShowArmorer));
+        ImGui.Text(Loc.F("Goldsmith: {0}", C.ShowGoldsmith));
+        ImGui.Text(Loc.F("Leatherworker {0}", C.ShowLeatherworker));
+        ImGui.Text(Loc.F("Weaver: {0}", C.ShowWeaver));
+        ImGui.Text(Loc.F("Alchemist: {0}", C.ShowAlchemist));
+        ImGui.Text(Loc.F("Culinarian: {0}", C.ShowCulinarian));
 
 
         foreach (var entry in C.workList)
@@ -106,36 +106,36 @@ internal class DebugWindow : Window
             ImGui.InputInt($"###LeveID Input {leve}", ref inputValue);
             entry.InputValue = inputValue;
             ImGui.SameLine();
-            ImGui.Text($"Leve: {leveName} | Dict Value: {entry.InputValue}");
+            ImGui.Text(Loc.F("Leve: {0} | Dict Value: {1}", leveName, entry.InputValue));
         }
 
         ImGui.Text($"{CurrentMap().ToString()}");
 
-        ImGui.Text($"Pandora's Box: Auto-Select Turnin: {P.pandora.GetFeatureEnabled("Auto-select Turn-ins")}");
+        ImGui.Text(Loc.F("Pandora's Box: Auto-Select Turnin: {0}", P.pandora.GetFeatureEnabled("Auto-select Turn-ins")));
         ImGui.SameLine();
-        if (ImGui.Button("Toggle Auto-Select Turn-ins"))
+        if (ImGui.Button(Loc.T("Toggle Auto-Select Turn-ins")))
         {
             P.pandora.PauseFeature("Auto-select Turn-ins", 1000);
         }
-        if (ImGui.Button("Toggle Auto-Select Turn-ins Config"))
+        if (ImGui.Button(Loc.T("Toggle Auto-Select Turn-ins Config")))
         {
             P.pandora.SetFeatureEnabled("Auto-select Turn-ins", false);
         }
-        ImGui.Text($"Pandora's Box: Auto-Select Turnin: {P.pandora.GetConfigEnabled("Auto-select Turn-ins", "AutoConfirm")}");
+        ImGui.Text(Loc.F("Pandora's Box: Auto-Select Turnin: {0}", P.pandora.GetConfigEnabled("Auto-select Turn-ins", "AutoConfirm")));
     }
 
     public void TargetingDebug()
     {
         uint currentZone = CurrentTerritory();
-        if (ImGui.Button("Copy zoneID"))
+        if (ImGui.Button(Loc.T("Copy zoneID")))
         {
             ImGui.SetClipboardText($"ZoneID = {currentZone}");
         }
         ImGui.SameLine();
         ImGui.AlignTextToFramePadding();
-        ImGui.Text($"Zone ID: {currentZone}");
+        ImGui.Text(Loc.F("Zone ID: {0}", currentZone));
 
-        if (ImGui.Button("Copy current POS"))
+        if (ImGui.Button(Loc.T("Copy current POS")))
         {
             ImGui.SetClipboardText($"{Player.Position.X}f, {Player.Position.Y}f, {Player.Position.Z}f,");
         }
@@ -146,14 +146,14 @@ internal class DebugWindow : Window
         if (Svc.Targets?.Target != null)
         {
             // Get the GameObjectId and display it in the ImGui.Text box
-            ImGui.Text($"Name: {Svc.Targets.Target.Name}");
+            ImGui.Text(Loc.F("Name: {0}", Svc.Targets.Target.Name));
             ImGui.Text($"{Svc.Targets.Target.DataId}");
-            if (ImGui.Button("Copy DataID to clipboard"))
+            if (ImGui.Button(Loc.T("Copy DataID to clipboard")))
             {
                 ImGui.SetClipboardText($"{Svc.Targets.Target.DataId}");
             }
-            ImGui.Text($"Target Pos: {Svc.Targets.Target.Position}");
-            if (ImGui.Button("Copy Target XYZ"))
+            ImGui.Text(Loc.F("Target Pos: {0}", Svc.Targets.Target.Position));
+            if (ImGui.Button(Loc.T("Copy Target XYZ")))
             {
                 Vector3 roundedVector = new Vector3(
                     MathF.Round(Svc.Targets.Target.Position.X, 2),
@@ -167,7 +167,7 @@ internal class DebugWindow : Window
         else
         {
             // Optionally display a message if no target is selected
-            ImGui.Text("No target selected.");
+            ImGui.Text(Loc.T("No target selected."));
         }
     }
 
@@ -175,14 +175,14 @@ internal class DebugWindow : Window
 
     public void TeleportTest()
     {
-        if (ImGui.Button("Mounting Test"))
+        if (ImGui.Button(Loc.T("Mounting Test")))
         {
             TaskMountUp.Enqueue();
         }
 
         ImGui.SameLine(0, 5);
 
-        if (ImGui.Button("Dismount"))
+        if (ImGui.Button(Loc.T("Dismount")))
         {
             TaskDisMount.Enqueue();
         }
@@ -191,7 +191,7 @@ internal class DebugWindow : Window
         {
 
             ImGui.SameLine();
-            if (ImGui.Button("Copy Target's X & Z"))
+            if (ImGui.Button(Loc.T("Copy Target's X & Z")))
                 ImGui.SetClipboardText($"{Svc.Targets.Target.Position.X}f, {Svc.Targets.Target.Position.Z}f");
         }
 
@@ -202,7 +202,7 @@ internal class DebugWindow : Window
         {
             var cursorPos = ImGui.GetCursorPos();
             ImGui.SetCursorPos(new System.Numerics.Vector2(cursorPos.X + 5, cursorPos.Y - ImGui.GetTextLineHeightWithSpacing()));
-            ImGui.TextDisabled("Zone Searching");
+            ImGui.TextDisabled(Loc.T("Zone Searching"));
             ImGui.SetCursorPos(cursorPos); // Reset cursor to avoid overlap issues
         }
         ZoneSearch = ZoneSearch.Trim();
@@ -211,10 +211,10 @@ internal class DebugWindow : Window
         {
             if (ImGui.BeginTable("Debug Leve Table V2", 4, ImGuiTableFlags.RowBg | ImGuiTableFlags.Borders | ImGuiTableFlags.Resizable))
             {
-                ImGui.TableSetupColumn("NPC Name", ImGuiTableColumnFlags.WidthFixed, 200);
-                ImGui.TableSetupColumn("Location", ImGuiTableColumnFlags.WidthFixed, 200);
-                ImGui.TableSetupColumn("Teleport", ImGuiTableColumnFlags.WidthFixed, 200);
-                ImGui.TableSetupColumn("Flag", ImGuiTableColumnFlags.WidthFixed, 75);
+                ImGui.TableSetupColumn(Loc.T("NPC Name"), ImGuiTableColumnFlags.WidthFixed, 200);
+                ImGui.TableSetupColumn(Loc.T("Location"), ImGuiTableColumnFlags.WidthFixed, 200);
+                ImGui.TableSetupColumn(Loc.T("Teleport"), ImGuiTableColumnFlags.WidthFixed, 200);
+                ImGui.TableSetupColumn(Loc.T("Flag"), ImGuiTableColumnFlags.WidthFixed, 75);
 
                 ImGui.TableHeadersRow();
 
@@ -246,7 +246,7 @@ internal class DebugWindow : Window
                     if (ImGui.IsItemHovered())
                     {
                         ImGui.BeginTooltip();
-                        ImGui.Text($"NPC ID: {entry.Key}");
+                        ImGui.Text(Loc.F("NPC ID: {0}", entry.Key));
                         ImGui.EndTooltip();
                     }
 
@@ -255,12 +255,12 @@ internal class DebugWindow : Window
                     if (ImGui.IsItemHovered())
                     {
                         ImGui.BeginTooltip();
-                        ImGui.Text($"Zone ID: {entry.Value.ZoneID}");
+                        ImGui.Text(Loc.F("Zone ID: {0}", entry.Value.ZoneID));
                         ImGui.EndTooltip();
                     }
 
                     ImGui.TableNextColumn();
-                    if (ImGui.Button("Move to NPC"))
+                    if (ImGui.Button(Loc.T("Move to NPC")))
                     {
                         var NPCLocation = entry.Value.NPCInteractZone;
                         var NPCId = entry.Key;
@@ -276,7 +276,7 @@ internal class DebugWindow : Window
                     }
 
                     ImGui.TableNextColumn();
-                    if (ImGuiEx.IconButton(FontAwesomeIcon.Flag, "Flag Button"))
+                    if (ImGuiEx.IconButton(FontAwesomeIcon.Flag, Loc.T("Flag Button")))
                     {
                         var flagX = entry.Value.flagX;
                         var flagZ = entry.Value.flagZ;
@@ -314,7 +314,7 @@ internal class DebugWindow : Window
         {
             var cursorPos = ImGui.GetCursorPos();
             ImGui.SetCursorPos(new System.Numerics.Vector2(cursorPos.X + 5, cursorPos.Y - ImGui.GetTextLineHeightWithSpacing()));
-            ImGui.TextDisabled("Turnin NPC Search");
+            ImGui.TextDisabled(Loc.T("Turnin NPC Search"));
             ImGui.SetCursorPos(cursorPos); // Reset cursor to avoid overlap issues
         }
         turninNPCResult = turninNPCResult.Trim();
@@ -325,7 +325,7 @@ internal class DebugWindow : Window
         {
             var cursorPos = ImGui.GetCursorPos();
             ImGui.SetCursorPos(new System.Numerics.Vector2(cursorPos.X + 5, cursorPos.Y - ImGui.GetTextLineHeightWithSpacing()));
-            ImGui.TextDisabled("Leve NPC Search");
+            ImGui.TextDisabled(Loc.T("Leve NPC Search"));
             ImGui.SetCursorPos(cursorPos); // Reset cursor to avoid overlap issues
         }
         LeveNPCResult = LeveNPCResult.Trim();
@@ -336,19 +336,19 @@ internal class DebugWindow : Window
         {
             var cursorPos = ImGui.GetCursorPos();
             ImGui.SetCursorPos(new System.Numerics.Vector2(cursorPos.X + 5, cursorPos.Y - ImGui.GetTextLineHeightWithSpacing()));
-            ImGui.TextDisabled("Leve Name Search");
+            ImGui.TextDisabled(Loc.T("Leve Name Search"));
             ImGui.SetCursorPos(cursorPos); // Reset cursor to avoid overlap issues
         }
         LeveNameSearch = LeveNameSearch.Trim();
 
         ImGui.SetNextItemWidth(125);
-        ImGui.InputInt("Gil Input", ref gilAmount);
+        ImGui.InputInt(Loc.T("Gil Input"), ref gilAmount);
 
         ImGui.SetNextItemWidth(300);
-        ImGui.SliderInt("Min Level", ref minLevel, 1, 98);
+        ImGui.SliderInt(Loc.T("Min Level"), ref minLevel, 1, 98);
 
         ImGui.SameLine();
-        if (ImGui.Button("Copy all leveIds"))
+        if (ImGui.Button(Loc.T("Copy all leveIds")))
         {
             // You now have a HashSet of visible leve IDs
             // You can store, print, or export them as needed
@@ -365,21 +365,21 @@ internal class DebugWindow : Window
 
         if (ImGui.BeginTable("NPC Info Table", 14, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.Resizable))
         {
-            ImGui.TableSetupColumn("Amount", ImGuiTableColumnFlags.WidthFixed, col1Width);
+            ImGui.TableSetupColumn(Loc.T("Amount"), ImGuiTableColumnFlags.WidthFixed, col1Width);
             ImGui.TableSetupColumn("LeveID", ImGuiTableColumnFlags.WidthFixed, 50);
-            ImGui.TableSetupColumn("Leve Name", ImGuiTableColumnFlags.WidthFixed, col2Width);
-            ImGui.TableSetupColumn("Level", ImGuiTableColumnFlags.WidthFixed, col3Width);
+            ImGui.TableSetupColumn(Loc.T("Leve Name"), ImGuiTableColumnFlags.WidthFixed, col2Width);
+            ImGui.TableSetupColumn(Loc.T("Level"), ImGuiTableColumnFlags.WidthFixed, col3Width);
             ImGui.TableSetupColumn("JobType", ImGuiTableColumnFlags.WidthFixed, 50);
-            ImGui.TableSetupColumn("Leve Vendor Name");
-            ImGui.TableSetupColumn("Leve Turnin Vendor Name");
-            ImGui.TableSetupColumn("Zone Start");
-            ImGui.TableSetupColumn("Zone End");
-            ImGui.TableSetupColumn("Leve Cost");
-            ImGui.TableSetupColumn("EXP Reward");
-            ImGui.TableSetupColumn("Gil Reward");
-            ImGui.TableSetupColumn("Item Name");
-            ImGui.TableSetupColumn("Turnin Amount");
-            ImGui.TableSetupColumn("Current Amount");
+            ImGui.TableSetupColumn(Loc.T("Leve Vendor Name"));
+            ImGui.TableSetupColumn(Loc.T("Leve Turnin Vendor Name"));
+            ImGui.TableSetupColumn(Loc.T("Zone Start"));
+            ImGui.TableSetupColumn(Loc.T("Zone End"));
+            ImGui.TableSetupColumn(Loc.T("Leve Cost"));
+            ImGui.TableSetupColumn(Loc.T("EXP Reward"));
+            ImGui.TableSetupColumn(Loc.T("Gil Reward"));
+            ImGui.TableSetupColumn(Loc.T("Item Name"));
+            ImGui.TableSetupColumn(Loc.T("Turnin Amount"));
+            ImGui.TableSetupColumn(Loc.T("Current Amount"));
 
             ImGui.TableHeadersRow();
 
@@ -396,7 +396,7 @@ internal class DebugWindow : Window
                 int leveCost = entry.Value.AllowanceCost;
                 int gilReward = entry.Value.GilReward;
                
-                string turninVendorName = "Not a valid turnin vendor!";
+                string turninVendorName = Loc.T("Not a valid turnin vendor!");
                 uint turninVendorId = 0;
                 string leveEndZoneName = "";
 
@@ -451,7 +451,7 @@ internal class DebugWindow : Window
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text("Amount that is currently set to run");
+                    ImGui.Text(Loc.T("Amount that is currently set to run"));
                     ImGui.EndTooltip();
                 }
 
@@ -489,7 +489,7 @@ internal class DebugWindow : Window
                 if (ImGui.IsItemHovered())
                 {
                     ImGui.BeginTooltip();
-                    ImGui.Text($"ID: {leveVendorId}");
+                    ImGui.Text(Loc.F("ID: {0}", leveVendorId));
                     ImGui.EndTooltip();
                 }
 
@@ -506,7 +506,7 @@ internal class DebugWindow : Window
                     if (ImGui.IsItemHovered())
                     {
                         ImGui.BeginTooltip();
-                        ImGui.Text($"ID: {turninVendorId}");
+                        ImGui.Text(Loc.F("ID: {0}", turninVendorId));
                         ImGui.EndTooltip();
                     }
                 }
@@ -542,10 +542,10 @@ internal class DebugWindow : Window
         bool UlDahLeveNPC = IsMSQComplete(65856); // Way down in the hole
         bool GridaniaNPC = IsMSQComplete(65665); // Spirithold Broken
 
-        ImGui.Text("Started in:");
-        ImGui.Text($"Limsa?    -> {LimsaLeveNPC}");
-        ImGui.Text($"Ul' Dah? -> {UlDahLeveNPC}");
-        ImGui.Text($"Gridania -> {GridaniaNPC}");
+        ImGui.Text(Loc.T("Started in:"));
+        ImGui.Text(Loc.F("Limsa?    -> {0}", LimsaLeveNPC));
+        ImGui.Text(Loc.F("Ul' Dah? -> {0}", UlDahLeveNPC));
+        ImGui.Text(Loc.F("Gridania -> {0}", GridaniaNPC));
 
         // The 3 possible starting leves:
         bool levesofBentbranch = IsMSQComplete(65756); // Gridania startpoint
@@ -568,7 +568,7 @@ internal class DebugWindow : Window
                 return false;
         }
 
-        ImGui.Text($"Able to pick up leves from other locations: {BothQuest()}");
+        ImGui.Text(Loc.F("Able to pick up leves from other locations: {0}", BothQuest()));
 
         ImGui.NewLine();
 
@@ -587,19 +587,19 @@ internal class DebugWindow : Window
         uint LevesofMoraby = 66231;
         uint LevesofCostadelSol = 66232;
 
-        ImGui.Text($"Wineport Unlocked: {CanDoLeves(LevesofWineport)}");
-        ImGui.Text($"Camp Bluefog Unlocked: {CanDoLeves(LevesofCampBluefog)}");
-        ImGui.Text($"The Observatorium Unlocked: {CanDoLeves(LevesoftheObservatorium)}");
-        ImGui.Text($"Whitbrim Unlocked: {CanDoLeves(LevesofWhitbrim)}");
-        ImGui.Text($"Staint Coinachs Find Unlocked: {CanDoLeves(LevesofSaintCoinachsFind)}");
-        ImGui.Text($"Hawthorne Unlocked: {CanDoLeves(LevesofHawthorne)}");
-        ImGui.Text($"Quarrymill Unlocked: {CanDoLeves(LevesofQuarrymill)}");
-        ImGui.Text($"Camp Tranquil Unlocked: {CanDoLeves(LevesofCampTranquil)}");
-        ImGui.Text($"Camp Drybone Unlocked: {CanDoLeves(LevesofCampDrybone)}");
-        ImGui.Text($"Little Ala Mhigo Unlocked: {CanDoLeves(LevesofLittleAlaMhigo)}");
-        ImGui.Text($"Aleport Unlocked: {CanDoLeves(LevesofAleport)}");
-        ImGui.Text($"Moraby Unlocked: {CanDoLeves(LevesofMoraby)}");
-        ImGui.Text($"Costa del Sol Unlocked: {CanDoLeves(LevesofCostadelSol)}");
+        ImGui.Text(Loc.F("Wineport Unlocked: {0}", CanDoLeves(LevesofWineport)));
+        ImGui.Text(Loc.F("Camp Bluefog Unlocked: {0}", CanDoLeves(LevesofCampBluefog)));
+        ImGui.Text(Loc.F("The Observatorium Unlocked: {0}", CanDoLeves(LevesoftheObservatorium)));
+        ImGui.Text(Loc.F("Whitbrim Unlocked: {0}", CanDoLeves(LevesofWhitbrim)));
+        ImGui.Text(Loc.F("Staint Coinachs Find Unlocked: {0}", CanDoLeves(LevesofSaintCoinachsFind)));
+        ImGui.Text(Loc.F("Hawthorne Unlocked: {0}", CanDoLeves(LevesofHawthorne)));
+        ImGui.Text(Loc.F("Quarrymill Unlocked: {0}", CanDoLeves(LevesofQuarrymill)));
+        ImGui.Text(Loc.F("Camp Tranquil Unlocked: {0}", CanDoLeves(LevesofCampTranquil)));
+        ImGui.Text(Loc.F("Camp Drybone Unlocked: {0}", CanDoLeves(LevesofCampDrybone)));
+        ImGui.Text(Loc.F("Little Ala Mhigo Unlocked: {0}", CanDoLeves(LevesofLittleAlaMhigo)));
+        ImGui.Text(Loc.F("Aleport Unlocked: {0}", CanDoLeves(LevesofAleport)));
+        ImGui.Text(Loc.F("Moraby Unlocked: {0}", CanDoLeves(LevesofMoraby)));
+        ImGui.Text(Loc.F("Costa del Sol Unlocked: {0}", CanDoLeves(LevesofCostadelSol)));
 
         bool CanDoLeves(uint QuestRequired)
         {
@@ -639,7 +639,7 @@ internal class DebugWindow : Window
 
         foreach (var clientId in FishPeeps)
         {
-            ImGui.Text($"ClientID: {clientId}");
+            ImGui.Text(Loc.F("ClientID: {0}", clientId));
         }
     }
 
@@ -647,7 +647,7 @@ internal class DebugWindow : Window
 
     public unsafe void LeveVendor()
     {
-        if (ImGui.Button("Clear Dictionary"))
+        if (ImGui.Button(Loc.T("Clear Dictionary")))
         {
             ViableLeves.Clear();
         }
@@ -662,15 +662,15 @@ internal class DebugWindow : Window
         }
         foreach (var leve in ViableLeves)
         {
-            ImGui.Text($"Leves in Dictionary: {leve.Value}");
+            ImGui.Text(Loc.F("Leves in Dictionary: {0}", leve.Value));
         }
 
 
-        if (ImGui.CollapsingHeader("Debug"))
+        if (ImGui.CollapsingHeader(Loc.T("Debug")))
         {
             if (TryGetAddonMaster<GuildLeve>("GuildLeve", out var m) && m.IsAddonReady)
             {
-                ImGui.Text("All Available Leves:");
+                ImGui.Text(Loc.T("All Available Leves:"));
                 foreach (var l in m.Levequests)
                 {
                     var leveMatch = ViableLeves.FirstOrDefault(v => v.Value == l.Name);
@@ -690,7 +690,7 @@ internal class DebugWindow : Window
                         ImGui.SetClipboardText(l.Name);
                     }
                     ImGui.SameLine();
-                    if (ImGui.SmallButton("Select##" + l.Name)) l.Select();
+                    if (ImGui.SmallButton(Loc.T("Select##") + l.Name)) l.Select();
                 }
                 ref var r = ref Ref<int>.Get("Leve");
                 ImGui.InputInt("id", ref r);
@@ -702,7 +702,7 @@ internal class DebugWindow : Window
                 {
                     if (det.CanInitiate)
                     {
-                        if (ImGui.Button("Initiate")) det.Initiate();
+                        if (ImGui.Button(Loc.T("Initiate"))) det.Initiate();
                     }
                 }
             }
@@ -717,12 +717,12 @@ internal class DebugWindow : Window
 
     public void GatheringTest()
     {
-        ImGui.Text("Statuses");
-        ImGui.Text($"Gathering [Normal]: {Svc.Condition[ConditionFlag.Gathering]}");
-        ImGuiEx.HelpMarker("Interacting with Gathering Node", sameLine: true);
+        ImGui.Text(Loc.T("Statuses"));
+        ImGui.Text(Loc.F("Gathering [Normal]: {0}", Svc.Condition[ConditionFlag.Gathering]));
+        ImGuiEx.HelpMarker(Loc.T("Interacting with Gathering Node"), sameLine: true);
 
-        ImGui.Text($"Gathering [Gathering42] {Svc.Condition[ConditionFlag.ExecutingGatheringAction]}");
-        ImGuiEx.HelpMarker("Interacting with Gathering Node/Using Buffs", sameLine: true);
+        ImGui.Text(Loc.F("Gathering [Gathering42] {0}", Svc.Condition[ConditionFlag.ExecutingGatheringAction]));
+        ImGuiEx.HelpMarker(Loc.T("Interacting with Gathering Node/Using Buffs"), sameLine: true);
 
         foreach (var x in Svc.Objects)
         {
@@ -734,27 +734,27 @@ internal class DebugWindow : Window
                     MathF.Round(x.Position.Z, 2)
                     );
 
-                ImGuiEx.Text($"Gathering Point: {x.DataId} |  Location: {rounded} | Distance: {GetDistanceToPlayer(x):N2} |  Targetable: {x.IsTargetable}");
+                ImGuiEx.Text(Loc.F("Gathering Point: {0} |  Location: {1} | Distance: {2:N2} |  Targetable: {3}", x.DataId, rounded, GetDistanceToPlayer(x), x.IsTargetable));
             }
         }
 
         if (TryGetAddonMaster<AddonMaster.Gathering>("Gathering", out var m) && m.IsAddonReady)
         {
-            ImGui.Text("Gathering Test");
-            ImGui.Text($"Current Integrity: {m.CurrentIntegrity}");
-            ImGui.Text($"Total Integrity: {m.TotalIntegrity}");
-            ImGui.Text($"Node ID: {Svc.Targets.Target.DataId}");
-            ImGui.Text($"Type: {Svc.Targets.Target.ObjectKind}");
+            ImGui.Text(Loc.T("Gathering Test"));
+            ImGui.Text(Loc.F("Current Integrity: {0}", m.CurrentIntegrity));
+            ImGui.Text(Loc.F("Total Integrity: {0}", m.TotalIntegrity));
+            ImGui.Text(Loc.F("Node ID: {0}", Svc.Targets.Target.DataId));
+            ImGui.Text(Loc.F("Type: {0}", Svc.Targets.Target.ObjectKind));
 
             foreach (var item in m.GatheredItems)
             {
                 if (item.ItemID == 0)
                     continue;
 
-                ImGui.Text($"{item.ItemName} ID: ({item.ItemID})");
-                ImGui.Text($"Gathering Chance: {item.GatherChance} | Boon %%: {item.BoonChance}");
+                ImGui.Text(Loc.F("{0} ID: ({1})", item.ItemName, item.ItemID));
+                ImGui.Text(Loc.F("Gathering Chance: {0} | Boon %%: {1}", item.GatherChance, item.BoonChance));
                 ImGui.SameLine();
-                if (ImGui.Button("Select##" + item.ItemName)) item.Gather();
+                if (ImGui.Button(Loc.T("Select##") + item.ItemName)) item.Gather();
             }
         }
     }
@@ -783,7 +783,7 @@ internal class DebugWindow : Window
         var LeveSheet = Svc.Data.GetExcelSheet<Leve>();
         var RecipeSheet = Svc.Data.GetExcelSheet<Recipe>();
 
-        if (ImGui.Button("Update Item List"))
+        if (ImGui.Button(Loc.T("Update Item List")))
         {
             AllItems.Clear();
             ArtisanPreCrafts.Clear();
@@ -821,30 +821,30 @@ internal class DebugWindow : Window
             }
         }
 
-        ImGui.Text("- - - All Items - - - ");
+        ImGui.Text(Loc.T("- - - All Items - - - "));
         foreach (var item in AllItems)
         {
             var itemName = Svc.Data.GetExcelSheet<Item>().GetRow(item.Key).Name.ToString();
 
-            ImGui.Text($"Item ID [{item.Key}]: {itemName} | Amount: {item.Value}");
+            ImGui.Text(Loc.F("Item ID [{0}]: {1} | Amount: {2}", item.Key, itemName, item.Value));
         }
 
-        ImGui.Text("- - - Artisan Pre Crafts - - -");
+        ImGui.Text(Loc.T("- - - Artisan Pre Crafts - - -"));
         foreach (var item in ArtisanPreCrafts)
         {
             var itemName = Svc.Data.GetExcelSheet<Item>().GetRow(item.Key).Name.ToString();
 
-            ImGui.Text($"Item ID: {itemName} | Amount: {item.Value}");
+            ImGui.Text(Loc.F("Item ID: {0} | Amount: {1}", itemName, item.Value));
         }
 
         ImGui.Spacing();
 
-        ImGui.Text("- - - Artisan Final Crafts - - -");
+        ImGui.Text(Loc.T("- - - Artisan Final Crafts - - -"));
         foreach (var item in ArtisanFinalCrafts)
         {
             var itemName = Svc.Data.GetExcelSheet<Item>().GetRow(item.Key).Name.ToString();
 
-            ImGui.Text($"Item ID: {itemName} | Amount: {item.Value}");
+            ImGui.Text(Loc.F("Item ID: {0} | Amount: {1}", itemName, item.Value));
         }
     }
 
