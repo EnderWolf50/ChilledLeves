@@ -486,18 +486,18 @@ f0b1f68dac	ChilledLeves/Ui/DebugWindow.cs	697	preserve	-	Callback			technical la
 73f870be5b	ChilledLeves/Ui/DebugWindow.cs	705	translate	P2	Initiate	Initiate=開始#Addon:470:0	開始	
 d60ec835cb	ChilledLeves/Ui/DebugWindow.cs	720	translate	P2	Statuses		狀態	
 0e43f3fe32	ChilledLeves/Ui/DebugWindow.cs	721	translate	P2	Gathering [Normal]: {0}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	採集 [Normal]：{0}	
-bf48a29785	ChilledLeves/Ui/DebugWindow.cs	722	translate	P2	Interacting with Gathering Node	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	正在與採集點互動	
+bf48a29785	ChilledLeves/Ui/DebugWindow.cs	722	translate	P2	Interacting with Gathering Node	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;node=採集點#glossary	正在與採集點互動	
 b72d57cb89	ChilledLeves/Ui/DebugWindow.cs	724	translate	P2	Gathering [Gathering42] {0}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	採集 [Gathering42] {0}	
-97b143d975	ChilledLeves/Ui/DebugWindow.cs	725	translate	P2	Interacting with Gathering Node/Using Buffs	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	正在與採集點互動/使用增益	
-33754dc268	ChilledLeves/Ui/DebugWindow.cs	737	translate	P2	Gathering Point: {0} |  Location: {1} | Distance: {2:N2} |  Targetable: {3}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0;Distance=距離#Addon:6691:0;Gathering=採集#AchievementCategory:56:0	採集點：{0} |  地點：{1} | 距離：{2:N2} |  可選取：{3}	
+97b143d975	ChilledLeves/Ui/DebugWindow.cs	725	translate	P2	Interacting with Gathering Node/Using Buffs	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;node=採集點#glossary	正在與採集點互動/使用增益	
+33754dc268	ChilledLeves/Ui/DebugWindow.cs	737	translate	P2	Gathering Point: {0} |  Location: {1} | Distance: {2:N2} |  Targetable: {3}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0;Distance=距離#Addon:6691:0;Gathering=採集#AchievementCategory:56:0;gathering point=採集點#glossary	採集點：{0} |  地點：{1} | 距離：{2:N2} |  可選取：{3}	
 3e0de80dd7	ChilledLeves/Ui/DebugWindow.cs	741	internal-id	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
 9b3f8d3870	ChilledLeves/Ui/DebugWindow.cs	743	translate	P2	Gathering Test	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	採集測試	
 148c4d85b8	ChilledLeves/Ui/DebugWindow.cs	744	translate	P2	Current Integrity: {0}	Integrity=耐久#Addon:14150:0	目前耐久：{0}	
 3a30de06ba	ChilledLeves/Ui/DebugWindow.cs	745	translate	P2	Total Integrity: {0}	Integrity=耐久#Addon:14150:0	總耐久：{0}	
-bfba4dc7b3	ChilledLeves/Ui/DebugWindow.cs	746	translate	P2	Node ID: {0}	ID=編號#Addon:1897:0	採集點編號：{0}	
+bfba4dc7b3	ChilledLeves/Ui/DebugWindow.cs	746	translate	P2	Node ID: {0}	ID=編號#Addon:1897:0;node=採集點#glossary	採集點編號：{0}	
 e785693c39	ChilledLeves/Ui/DebugWindow.cs	747	translate	P2	Type: {0}		類型：{0}	
 1f4cc8934f	ChilledLeves/Ui/DebugWindow.cs	754	translate	P2	{0} ID: ({1})	ID=編號#Addon:1897:0	{0} 編號：({1})	
-07ada80785	ChilledLeves/Ui/DebugWindow.cs	755	translate	P2	Gathering Chance: {0} | Boon %%: {1}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	採集機率：{0} | 額外獲得 %%：{1}	
+07ada80785	ChilledLeves/Ui/DebugWindow.cs	755	translate	P2	Gathering Chance: {0} | Boon %%: {1}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;boon=恩惠#glossary	採集機率：{0} | 額外獲得 %%：{1}	
 d99008add5	ChilledLeves/Ui/DebugWindow.cs	757	translate	P2	Select		選擇	
 5d07f9daca	ChilledLeves/Ui/DebugWindow.cs	786	translate	P2	Update Item List	!Item List=展品列表#Addon:6985:0;Item=道具#Addon:355:0	更新道具清單	
 eb5881c8f2	ChilledLeves/Ui/DebugWindow.cs	824	translate	P2	- - - All Items - - - 	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0	- - - 所有道具 - - - 	
@@ -511,8 +511,8 @@ d9bb5aef53	ChilledLeves/Ui/DebugWindow.cs	837	translate	P2	Item ID: {0} | Amount
 a645e512ab	ChilledLeves/Ui/DebugWindow.cs	875	log	-	Ingrediant: {0} does not exist, adding to list			
 4fdcbe7a3a	ChilledLeves/Ui/GatherModeUi.cs	16	preserve	-	Priority Leve Grind Window {0} 			window or mode name
 ea1fc61659	ChilledLeves/Ui/GatherModeUi.cs	66	preserve	-	Lv.			
-c60e4bc094	ChilledLeves/Ui/GatherModeUi.cs	66	translate	P1	All Leves Complete	Leves=理符任務#Addon:8337:0;Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;Complete=圓滿達成#Addon:3930:0;Complete=結束#Addon:6167:0;Complete=已達成#Addon:8909:0;Complete=達成#Addon:12441:0	所有理符任務已完成	stored in RunUntilSelected; translated where the combo draws it
-fad636ef23	ChilledLeves/Ui/GatherModeUi.cs	66	translate	P1	Just Because		沒有理由	stored in RunUntilSelected; translated where the combo draws it
+c60e4bc094	ChilledLeves/Ui/GatherModeUi.cs	66	translate	P1	All Leves Complete	Leves=理符任務#Addon:8337:0;Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;Complete=圓滿達成#Addon:3930:0;Complete=結束#Addon:6167:0;Complete=已達成#Addon:8909:0;Complete=達成#Addon:12441:0	所有理符任務已完成	wrapped at use: ChilledLeves/Ui/GatherModeUi.cs:750 stored in RunUntilSelected; translated where the combo draws it
+fad636ef23	ChilledLeves/Ui/GatherModeUi.cs	66	translate	P1	Just Because		沒有理由	wrapped at use: ChilledLeves/Ui/GatherModeUi.cs:750 stored in RunUntilSelected; translated where the combo draws it
 36c421e115	ChilledLeves/Ui/GatherModeUi.cs	117	translate	P1	Main Window		主視窗	
 4f1508d2f2	ChilledLeves/Ui/GatherModeUi.cs	118	translate	P1	Worklist Window	worklist=工作清單#glossary	工作清單視窗	
 0c33864e09	ChilledLeves/Ui/GatherModeUi.cs	122	translate	P1	Main Window		主視窗	
@@ -584,7 +584,7 @@ b15206890c	ChilledLeves/Ui/GatherModeUi.cs	679	internal-id	-
 f8a9386d5c	ChilledLeves/Ui/GatherModeUi.cs	748	internal-id	-				
 0f6fea2fe2	ChilledLeves/Ui/GatherModeUi.cs	767	internal-id	-				
 fb4e9c74a4	ChilledLeves/Ui/GatherModeUi.cs	793	internal-id	-				
-f81e661db4	ChilledLeves/Ui/MainWindow.cs	27	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	compared in code; translated where the button draws it
+f81e661db4	ChilledLeves/Ui/MainWindow.cs	27	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	wrapped at use: ChilledLeves/Ui/MainWindow.cs:167 compared in code; translated where the button draws it
 bfa34a79fa	ChilledLeves/Ui/MainWindow.cs	35	preserve	-	Chilled Leves {0} 	Leves=理符任務#Addon:8337:0		window or mode name
 c25d3e623a	ChilledLeves/Ui/MainWindow.cs	118	internal-id	-	MainLayout			
 4195adcbd6	ChilledLeves/Ui/MainWindow.cs	128	translate	P1	Controls		控制	
@@ -596,10 +596,10 @@ a878c76213	ChilledLeves/Ui/MainWindow.cs	134	preserve	-
 bd86d236f7	ChilledLeves/Ui/MainWindow.cs	159	internal-id	-				
 79d1d1601b	ChilledLeves/Ui/MainWindow.cs	164	internal-id	-	vnavmesh			
 2a33c17de2	ChilledLeves/Ui/MainWindow.cs	169	preserve	-	https://puni.sh/api/repository/veyn			
-82eb18a871	ChilledLeves/Ui/MainWindow.cs	170	translate	P1	Copied to Clipboard		已複製到剪貼簿	compared in code; translated where the button draws it
+82eb18a871	ChilledLeves/Ui/MainWindow.cs	170	translate	P1	Copied to Clipboard		已複製到剪貼簿	wrapped at use: ChilledLeves/Ui/MainWindow.cs:167 compared in code; translated where the button draws it
 d340248d4d	ChilledLeves/Ui/MainWindow.cs	177	translate	P1	Press the button to copy the repo to your clipboard		按下按鈕將儲存庫網址複製到剪貼簿	
 08248e25c6	ChilledLeves/Ui/MainWindow.cs	182	parser	-	Copied to Clipboard			
-3dd62d8fd2	ChilledLeves/Ui/MainWindow.cs	184	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	compared in code; translated where the button draws it
+3dd62d8fd2	ChilledLeves/Ui/MainWindow.cs	184	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	wrapped at use: ChilledLeves/Ui/MainWindow.cs:167 compared in code; translated where the button draws it
 8ba2bca495	ChilledLeves/Ui/MainWindow.cs	187	internal-id	-	vnavmesh			
 698c15fcb8	ChilledLeves/Ui/MainWindow.cs	189	translate	P1	Start		開始	
 61d10a6003	ChilledLeves/Ui/MainWindow.cs	198	translate	P1	Stop		停止	
@@ -773,15 +773,15 @@ a6627a0c7e	ChilledLeves/Ui/WorkListUi.cs	499	external-schema	-	Items : \n	Items=
 2d9d975fdd	ChilledLeves/Ui/WorkListUi.cs	523	preserve	-	{0}x {1}\n			
 21a24c802f	ChilledLeves/Ui/WorkListUi.cs	528	preserve	-	{0}			
 bcc341a7f8	ChilledLeves/Ui/WorkListUi.cs	531	log	-	Worklist copied to clipboard for Artisan			
-4e9e0f8ea4	ChilledLeves/Ui/WorkListUi.cs	539	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	compared in code; translated where the button draws it
+4e9e0f8ea4	ChilledLeves/Ui/WorkListUi.cs	539	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
 cfd8739116	ChilledLeves/Ui/WorkListUi.cs	563	translate	P1	Main Window		主視窗	
 d704ae500e	ChilledLeves/Ui/WorkListUi.cs	564	preserve	-	Priority Leve Grind Window			window or mode name
 8454aebbc2	ChilledLeves/Ui/WorkListUi.cs	572	internal-id	-	vnavmesh			
 00756c1dfc	ChilledLeves/Ui/WorkListUi.cs	577	preserve	-	https://puni.sh/api/repository/veyn			
-331912b075	ChilledLeves/Ui/WorkListUi.cs	578	translate	P1	Copied to Clipboard		已複製到剪貼簿	compared in code; translated where the button draws it
+331912b075	ChilledLeves/Ui/WorkListUi.cs	578	translate	P1	Copied to Clipboard		已複製到剪貼簿	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
 0bc127bf80	ChilledLeves/Ui/WorkListUi.cs	585	translate	P1	Press the button to copy the repo to your clipboard		按下按鈕將儲存庫網址複製到剪貼簿	
 23a44c6c05	ChilledLeves/Ui/WorkListUi.cs	590	parser	-	Copied to Clipboard			
-d52baa72d6	ChilledLeves/Ui/WorkListUi.cs	592	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	compared in code; translated where the button draws it
+d52baa72d6	ChilledLeves/Ui/WorkListUi.cs	592	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
 b7985a4962	ChilledLeves/Ui/WorkListUi.cs	595	internal-id	-	vnavmesh			
 3e6340ef18	ChilledLeves/Ui/WorkListUi.cs	597	translate	P1	Start		開始	
 8767aac166	ChilledLeves/Ui/WorkListUi.cs	607	translate	P1	Stop		停止	
@@ -792,10 +792,10 @@ e7586bab76	ChilledLeves/Ui/WorkListUi.cs	648	translate	P1	Main Window		主視窗
 ddbe30220b	ChilledLeves/Ui/WorkListUi.cs	649	preserve	-	Priority Leve Grind Window			window or mode name
 4ee5541774	ChilledLeves/Ui/WorkListUi.cs	657	internal-id	-	vnavmesh			
 1ecd67122e	ChilledLeves/Ui/WorkListUi.cs	662	preserve	-	https://puni.sh/api/repository/veyn			
-690b269442	ChilledLeves/Ui/WorkListUi.cs	663	translate	P1	Copied to Clipboard		已複製到剪貼簿	compared in code; translated where the button draws it
+690b269442	ChilledLeves/Ui/WorkListUi.cs	663	translate	P1	Copied to Clipboard		已複製到剪貼簿	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
 e129ee9ca2	ChilledLeves/Ui/WorkListUi.cs	670	translate	P1	Press the button to copy the repo to your clipboard		按下按鈕將儲存庫網址複製到剪貼簿	
 00a65f3908	ChilledLeves/Ui/WorkListUi.cs	675	parser	-	Copied to Clipboard			
-b05b8efd91	ChilledLeves/Ui/WorkListUi.cs	677	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	compared in code; translated where the button draws it
+b05b8efd91	ChilledLeves/Ui/WorkListUi.cs	677	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
 a5c47ea544	ChilledLeves/Ui/WorkListUi.cs	680	internal-id	-	vnavmesh			
 8c9d331cde	ChilledLeves/Ui/WorkListUi.cs	682	translate	P1	Start		開始	
 0164d9aef5	ChilledLeves/Ui/WorkListUi.cs	692	translate	P1	Stop		停止	
@@ -819,7 +819,7 @@ f10f5eeeaa	ChilledLeves/Ui/WorkListUi.cs	762	internal-id	-
 033baef043	ChilledLeves/Ui/WorkListUi.cs	798	translate	P1	Artisan Final Items	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0;!Items=道具#AchievementKind:4:0	Artisan 成品	
 c949d023b2	ChilledLeves/Ui/WorkListUi.cs	803	translate	P1	Teamcraft Link		Teamcraft 連結	
 e7f69a49a4	ChilledLeves/Ui/WorkListUi.cs	808	translate	P1	Import/Export Worklists		匯入/匯出工作清單	
-2bdfaa1026	ChilledLeves/Ui/WorkListUi.cs	832	translate	P1	"Exports the items you need as a ""Pre-craft Items"" list. \n"	!Exports=出口#Addon:15263:0;Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0	將所需道具匯出為「半成品」清單。\n	glossary: pre-craft=半成品
+2bdfaa1026	ChilledLeves/Ui/WorkListUi.cs	832	translate	P1	"Exports the items you need as a ""Pre-craft Items"" list. \n"	!Exports=出口#Addon:15263:0;Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0;pre-craft=半成品#glossary	將所需道具匯出為「半成品」清單。\n	glossary: pre-craft=半成品
 d232e985e4	ChilledLeves/Ui/WorkListUi.cs	833	translate	P1	Does not include Final Items	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0;!Items=道具#AchievementKind:4:0	不含成品	
 11019ca834	ChilledLeves/Ui/WorkListUi.cs	847	translate	P1	"Exports the items you need as a ""Final Items"" list. \n"	!Exports=出口#Addon:15263:0;Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0	將所需道具匯出為「成品」清單。\n	
 d1637f55b1	ChilledLeves/Ui/WorkListUi.cs	848	translate	P1	Does not include Pre-Crafts		不含半成品	glossary: pre-craft=半成品
