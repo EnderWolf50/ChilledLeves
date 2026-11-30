@@ -336,13 +336,13 @@ e0608737e2	ChilledLeves/Ui/DebugWindow.cs	42	internal-id	-	ROR Debug Tabs
 17c818c50d	ChilledLeves/Ui/DebugWindow.cs	43	translate	P2	Main Debug		主要偵錯	
 84bf498023	ChilledLeves/Ui/DebugWindow.cs	44	translate	P2	Targeting Debug 	Targeting=目標#Addon:1303:0	目標偵錯 	
 76d2d940d4	ChilledLeves/Ui/DebugWindow.cs	45	translate	P2	Leve Table Debug 	Leves=理符任務#Addon:8337:0	理符任務表格偵錯 	
-e9b2dc2b66	ChilledLeves/Ui/DebugWindow.cs	46	translate	P2	NPC Vendor's	NPC=NPC角色#Addon:13149:0	NPC角色	
+e9b2dc2b66	ChilledLeves/Ui/DebugWindow.cs	46	translate	P2	NPC Vendor's	NPC=NPC角色#Addon:13149:0	NPC 商人的	
 7be0f2c931	ChilledLeves/Ui/DebugWindow.cs	47	translate	P2	Quest Checker	Quest=任務#Addon:12723:0	任務檢查	
 94d0361b5a	ChilledLeves/Ui/DebugWindow.cs	48	translate	P2	Star Test	star=星號#glossary	星號測試	
-24498387e6	ChilledLeves/Ui/DebugWindow.cs	49	translate	P2	Fish Peeps	!Fish=觀賞魚#Addon:6801:0;Fisher=漁師#ClassJob:18:0;NPC=NPC角色#Addon:13149:0	漁師NPC角色	
-35f291a90a	ChilledLeves/Ui/DebugWindow.cs	50	translate	P2	Leve Vendor Info	Leves=理符任務#Addon:8337:0	理符任務NPC角色資訊	
+24498387e6	ChilledLeves/Ui/DebugWindow.cs	49	translate	P2	Fish Peeps	!Fish=觀賞魚#Addon:6801:0;Fisher=漁師#ClassJob:18:0;NPC=NPC角色#Addon:13149:0	漁師 NPC	
+35f291a90a	ChilledLeves/Ui/DebugWindow.cs	50	translate	P2	Leve Vendor Info	Leves=理符任務#Addon:8337:0	理符任務 NPC 資訊	
 14607a9351	ChilledLeves/Ui/DebugWindow.cs	51	translate	P2	Gathering Debug	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0	採集偵錯	
-96531464a5	ChilledLeves/Ui/DebugWindow.cs	52	translate	P2	Crafting Debug	Crafting=製作特性#Addon:273:0;Crafting=能工巧匠#Addon:13233:0	能工巧匠偵錯	
+96531464a5	ChilledLeves/Ui/DebugWindow.cs	52	translate	P2	Crafting Debug	!Crafting=製作特性#Addon:273:0;!Crafting=能工巧匠#Addon:13233:0	製作偵錯	
 6a78fab44c	ChilledLeves/Ui/DebugWindow.cs	62	translate	P2	CID: {0:X16}		CID：{0:X16}	
 1a0728dee4	ChilledLeves/Ui/DebugWindow.cs	63	translate	P2	Copy CID		複製 CID	
 4f2c68b982	ChilledLeves/Ui/DebugWindow.cs	65	preserve	-	{0:X16}			
@@ -396,23 +396,23 @@ e8f9ab3b53	ChilledLeves/Ui/DebugWindow.cs	199	internal-id	-
 50488eb5e4	ChilledLeves/Ui/DebugWindow.cs	205	translate	P2	Zone Searching	zone=區域#glossary	區域搜尋	
 830a1ca0e7	ChilledLeves/Ui/DebugWindow.cs	210	internal-id	-	Debug Leve Peeps V2			
 de800183b9	ChilledLeves/Ui/DebugWindow.cs	212	internal-id	-	Debug Leve Table V2			
-303328fe9e	ChilledLeves/Ui/DebugWindow.cs	214	translate	P2	NPC Name	NPC=NPC角色#Addon:13149:0	NPC角色名稱	
+303328fe9e	ChilledLeves/Ui/DebugWindow.cs	214	translate	P2	NPC Name	NPC=NPC角色#Addon:13149:0	NPC 名稱	
 f13d9ca3b6	ChilledLeves/Ui/DebugWindow.cs	215	translate	P2	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點	
 4aca5469f6	ChilledLeves/Ui/DebugWindow.cs	216	translate	P2	Teleport	Teleport=傳送#Addon:186:0	傳送	
 c681c75d2b	ChilledLeves/Ui/DebugWindow.cs	217	translate	P2	Flag	flag=旗標#glossary	旗標	
 0033557a9f	ChilledLeves/Ui/DebugWindow.cs	239	preserve	-	{0}			
-7a8d736916	ChilledLeves/Ui/DebugWindow.cs	249	translate	P2	NPC ID: {0}	NPC=NPC角色#Addon:13149:0;ID=編號#Addon:1897:0	NPC角色編號：{0}	
+7a8d736916	ChilledLeves/Ui/DebugWindow.cs	249	translate	P2	NPC ID: {0}	NPC=NPC角色#Addon:13149:0;ID=編號#Addon:1897:0	NPC 編號：{0}	
 a00f5c0f1d	ChilledLeves/Ui/DebugWindow.cs	258	translate	P2	Zone ID: {0}	ID=編號#Addon:1897:0;zone=區域#glossary	區域編號：{0}	
-afd29eebab	ChilledLeves/Ui/DebugWindow.cs	263	translate	P2	Move to NPC	NPC=NPC角色#Addon:13149:0	移動到NPC角色	
+afd29eebab	ChilledLeves/Ui/DebugWindow.cs	263	translate	P2	Move to NPC	NPC=NPC角色#Addon:13149:0	移動到 NPC	
 170ac597b6	ChilledLeves/Ui/DebugWindow.cs	274	log	-	Not valid for movement			
 ae18320235	ChilledLeves/Ui/DebugWindow.cs	279	translate	P2	Flag Button	flag=旗標#glossary	旗標按鈕	
 d1f94b34b6	ChilledLeves/Ui/DebugWindow.cs	298	preserve	-				
 cacd5b25e5	ChilledLeves/Ui/DebugWindow.cs	299	preserve	-				
 2caca50fad	ChilledLeves/Ui/DebugWindow.cs	300	preserve	-				
 407a635ef6	ChilledLeves/Ui/DebugWindow.cs	311	internal-id	-				
-235d92565f	ChilledLeves/Ui/DebugWindow.cs	317	translate	P2	Turnin NPC Search	NPC=NPC角色#Addon:13149:0	遞交NPC角色搜尋	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+235d92565f	ChilledLeves/Ui/DebugWindow.cs	317	translate	P2	Turnin NPC Search	NPC=NPC角色#Addon:13149:0	遞交 NPC 搜尋	glossary: turn in=遞交 (Addon:88:0 Hand Over)
 f492e2a1c2	ChilledLeves/Ui/DebugWindow.cs	323	internal-id	-				
-73180c91ad	ChilledLeves/Ui/DebugWindow.cs	328	translate	P2	Leve NPC Search	NPC=NPC角色#Addon:13149:0;Leves=理符任務#Addon:8337:0	理符任務NPC角色搜尋	
+73180c91ad	ChilledLeves/Ui/DebugWindow.cs	328	translate	P2	Leve NPC Search	NPC=NPC角色#Addon:13149:0;Leves=理符任務#Addon:8337:0	理符任務 NPC 搜尋	
 a812a4616d	ChilledLeves/Ui/DebugWindow.cs	334	internal-id	-				
 c882d992a2	ChilledLeves/Ui/DebugWindow.cs	339	translate	P2	Leve Name Search	Leves=理符任務#Addon:8337:0	理符任務名稱搜尋	
 9619e5ba80	ChilledLeves/Ui/DebugWindow.cs	345	translate	P2	Gil Input	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	Gil 輸入	
@@ -426,8 +426,8 @@ a98ae6eb8b	ChilledLeves/Ui/DebugWindow.cs	369	preserve	-	LeveID
 26c187064f	ChilledLeves/Ui/DebugWindow.cs	370	translate	P2	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
 7b3d707118	ChilledLeves/Ui/DebugWindow.cs	371	translate	P2	Level	Level=等級#Addon:335:0	等級	
 808ce6766e	ChilledLeves/Ui/DebugWindow.cs	372	preserve	-	JobType			
-b78aee82b9	ChilledLeves/Ui/DebugWindow.cs	373	translate	P2	Leve Vendor Name	Leves=理符任務#Addon:8337:0	理符任務NPC角色名稱	
-cb62e0407a	ChilledLeves/Ui/DebugWindow.cs	374	translate	P2	Leve Turnin Vendor Name	Leves=理符任務#Addon:8337:0	理符任務遞交NPC角色名稱	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+b78aee82b9	ChilledLeves/Ui/DebugWindow.cs	373	translate	P2	Leve Vendor Name	Leves=理符任務#Addon:8337:0	理符任務 NPC 名稱	
+cb62e0407a	ChilledLeves/Ui/DebugWindow.cs	374	translate	P2	Leve Turnin Vendor Name	Leves=理符任務#Addon:8337:0	理符任務遞交 NPC 名稱	glossary: turn in=遞交 (Addon:88:0 Hand Over)
 5b0e1585f3	ChilledLeves/Ui/DebugWindow.cs	375	translate	P2	Zone Start	zone=區域#glossary	起始區域	
 81082487dc	ChilledLeves/Ui/DebugWindow.cs	376	translate	P2	Zone End	zone=區域#glossary	結束區域	
 df284a6ff7	ChilledLeves/Ui/DebugWindow.cs	377	translate	P2	Leve Cost	Cost=費用#Addon:857:0;Cost=所需探險幣#Addon:2335:0;Cost=召喚點#Addon:9603:0;Cost=必要經費#Addon:14348:0;Leves=理符任務#Addon:8337:0	理符任務費用	
@@ -436,7 +436,7 @@ c967fe2e08	ChilledLeves/Ui/DebugWindow.cs	379	translate	P2	Gil Reward	Gil=Gil#Ad
 2f1665c08a	ChilledLeves/Ui/DebugWindow.cs	380	translate	P2	Item Name	item name=道具名#Addon:3635:0	道具名	
 5dcfdfbccf	ChilledLeves/Ui/DebugWindow.cs	381	translate	P2	Turnin Amount		遞交數量	glossary: turn in=遞交 (Addon:88:0 Hand Over)
 333336a8c7	ChilledLeves/Ui/DebugWindow.cs	382	translate	P2	Current Amount		目前數量	
-4b745c2b21	ChilledLeves/Ui/DebugWindow.cs	399	translate	P2	Not a valid turnin vendor!		不是有效的遞交NPC角色！	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+4b745c2b21	ChilledLeves/Ui/DebugWindow.cs	399	translate	P2	Not a valid turnin vendor!		不是有效的遞交 NPC！	glossary: turn in=遞交 (Addon:88:0 Hand Over)
 8fe2c69518	ChilledLeves/Ui/DebugWindow.cs	401	preserve	-				
 a1b2837010	ChilledLeves/Ui/DebugWindow.cs	449	preserve	-	{0}			
 de53d28ee4	ChilledLeves/Ui/DebugWindow.cs	454	translate	P2	Amount that is currently set to run		目前設定要執行的數量	
@@ -470,8 +470,8 @@ e3ce1763a3	ChilledLeves/Ui/DebugWindow.cs	602	translate	P2	Costa del Sol Unlocke
 edc15aa0b0	ChilledLeves/Ui/DebugWindow.cs	613	preserve	-	ui/uld/linkshell_hr1.tex			
 08a9d14493	ChilledLeves/Ui/DebugWindow.cs	616	log	-	Success			
 eee4c00956	ChilledLeves/Ui/DebugWindow.cs	642	translate	P2	ClientID: {0}		ClientID：{0}	
-a9ab5ecbbb	ChilledLeves/Ui/DebugWindow.cs	650	translate	P2	Clear Dictionary	Dictionary=辭典#Addon:403:0	清除辭典	
-c1323572af	ChilledLeves/Ui/DebugWindow.cs	665	translate	P2	Leves in Dictionary: {0}	Leves=理符任務#Addon:8337:0;Dictionary=辭典#Addon:403:0	辭典中的理符任務：{0}	
+a9ab5ecbbb	ChilledLeves/Ui/DebugWindow.cs	650	translate	P2	Clear Dictionary	!Dictionary=辭典#Addon:403:0	清除字典	
+c1323572af	ChilledLeves/Ui/DebugWindow.cs	665	translate	P2	Leves in Dictionary: {0}	Leves=理符任務#Addon:8337:0;!Dictionary=辭典#Addon:403:0	字典中的理符任務：{0}	
 92339d85f1	ChilledLeves/Ui/DebugWindow.cs	669	translate	P2	Debug		偵錯	
 b834674ed5	ChilledLeves/Ui/DebugWindow.cs	671	preserve	-	GuildLeve			
 f168caff14	ChilledLeves/Ui/DebugWindow.cs	673	translate	P2	All Available Leves:	Leves=理符任務#Addon:8337:0	所有可接取的理符任務：	
@@ -497,7 +497,7 @@ b72d57cb89	ChilledLeves/Ui/DebugWindow.cs	724	translate	P2	Gathering [Gathering4
 bfba4dc7b3	ChilledLeves/Ui/DebugWindow.cs	746	translate	P2	Node ID: {0}	ID=編號#Addon:1897:0;node=採集點#glossary	採集點編號：{0}	
 e785693c39	ChilledLeves/Ui/DebugWindow.cs	747	translate	P2	Type: {0}		類型：{0}	
 1f4cc8934f	ChilledLeves/Ui/DebugWindow.cs	754	translate	P2	{0} ID: ({1})	ID=編號#Addon:1897:0	{0} 編號：({1})	
-07ada80785	ChilledLeves/Ui/DebugWindow.cs	755	translate	P2	Gathering Chance: {0} | Boon %%: {1}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;!boon=恩惠#glossary	採集機率：{0} | 額外獲得 %%：{1}	
+07ada80785	ChilledLeves/Ui/DebugWindow.cs	755	translate	P2	Gathering Chance: {0} | Boon %%: {1}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;!boon=恩惠#glossary	採集機率：{0} | 恩惠 %%：{1}	
 d99008add5	ChilledLeves/Ui/DebugWindow.cs	757	translate	P2	Select		選擇	
 5d07f9daca	ChilledLeves/Ui/DebugWindow.cs	786	translate	P2	Update Item List	!Item List=展品列表#Addon:6985:0;Item=道具#Addon:355:0	更新道具清單	
 eb5881c8f2	ChilledLeves/Ui/DebugWindow.cs	824	translate	P2	- - - All Items - - - 	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0	- - - 所有道具 - - - 	
@@ -556,20 +556,20 @@ ce1b6f072a	ChilledLeves/Ui/GatherModeUi.cs	384	preserve	-	{0}
 8d8d46b131	ChilledLeves/Ui/GatherModeUi.cs	388	preserve	-	{0}			
 ec4761fa1a	ChilledLeves/Ui/GatherModeUi.cs	404	translate	P1	Start Gathering Leves	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Leves=理符任務#Addon:8337:0;Gathering=採集#AchievementCategory:56:0	開始採集理符任務	
 aaac84ca2d	ChilledLeves/Ui/GatherModeUi.cs	415	translate	P1	Stop Gathering Leves	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Leves=理符任務#Addon:8337:0;Gathering=採集#AchievementCategory:56:0	停止採集理符任務	
-d1d4abfe0f	ChilledLeves/Ui/GatherModeUi.cs	428	translate	P1	Levequest NPC:	NPC=NPC角色#Addon:13149:0	理符任務NPC角色：	
+d1d4abfe0f	ChilledLeves/Ui/GatherModeUi.cs	428	translate	P1	Levequest NPC:	NPC=NPC角色#Addon:13149:0	理符任務 NPC：	
 70ed9f708f	ChilledLeves/Ui/GatherModeUi.cs	431	preserve	-	{0} → {1}			
-03b4d27151	ChilledLeves/Ui/GatherModeUi.cs	439	translate	P1	Open NPC Selection	NPC=NPC角色#Addon:13149:0	開啟NPC角色選擇	
+03b4d27151	ChilledLeves/Ui/GatherModeUi.cs	439	translate	P1	Open NPC Selection	NPC=NPC角色#Addon:13149:0	開啟 NPC 選擇	
 0b327307e4	ChilledLeves/Ui/GatherModeUi.cs	441	internal-id	-	NPC Selection Popup			
-4aef4b57a4	ChilledLeves/Ui/GatherModeUi.cs	448	translate	P1	Open NPC Selection	NPC=NPC角色#Addon:13149:0	開啟NPC角色選擇	
+4aef4b57a4	ChilledLeves/Ui/GatherModeUi.cs	448	translate	P1	Open NPC Selection	NPC=NPC角色#Addon:13149:0	開啟 NPC 選擇	
 c676452382	ChilledLeves/Ui/GatherModeUi.cs	450	internal-id	-	NPC Selection Popup			
 54ff236e42	ChilledLeves/Ui/GatherModeUi.cs	458	internal-id	-	NPC Selection Popup			
 e92bfa821e	ChilledLeves/Ui/GatherModeUi.cs	474	internal-id	-	NPC Table			
-866a17f713	ChilledLeves/Ui/GatherModeUi.cs	477	translate	P1	NPC Name	NPC=NPC角色#Addon:13149:0	NPC角色名稱	
+866a17f713	ChilledLeves/Ui/GatherModeUi.cs	477	translate	P1	NPC Name	NPC=NPC角色#Addon:13149:0	NPC 名稱	
 7078baad99	ChilledLeves/Ui/GatherModeUi.cs	478	translate	P1	Level	Level=等級#Addon:335:0	等級	
 202d6b0073	ChilledLeves/Ui/GatherModeUi.cs	479	translate	P1	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點	
 13d1779399	ChilledLeves/Ui/GatherModeUi.cs	525	preserve	-				
 43dcc23a73	ChilledLeves/Ui/GatherModeUi.cs	551	internal-id	-	NPC Table			
-882f603925	ChilledLeves/Ui/GatherModeUi.cs	554	translate	P1	NPC Name	NPC=NPC角色#Addon:13149:0	NPC角色名稱	
+882f603925	ChilledLeves/Ui/GatherModeUi.cs	554	translate	P1	NPC Name	NPC=NPC角色#Addon:13149:0	NPC 名稱	
 73732f83b6	ChilledLeves/Ui/GatherModeUi.cs	555	translate	P1	Level	Level=等級#Addon:335:0	等級	
 8eae78e191	ChilledLeves/Ui/GatherModeUi.cs	556	translate	P1	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點	
 4101dfc2e4	ChilledLeves/Ui/GatherModeUi.cs	578	preserve	-				
@@ -619,8 +619,8 @@ c2677851d7	ChilledLeves/Ui/MainWindow.cs	255	translate	P1	Filter Leves	Leves=理
 c32782af60	ChilledLeves/Ui/MainWindow.cs	277	translate	P1	Show only leves marked as favorites	Leves=理符任務#Addon:8337:0;Favorites=我的最愛#Addon:2081:0	僅顯示標記為我的最愛的理符任務	
 ecd57cb806	ChilledLeves/Ui/MainWindow.cs	286	translate	P1	Show Completed Only	!Completed=完成數量#Addon:102341:0;!Completed=記錄數量#Addon:102342:0;!Completed=設定數量#Addon:102343:0;Complete=已完成#Addon:453:0	僅顯示已完成	
 24143ec2da	ChilledLeves/Ui/MainWindow.cs	300	translate	P1	Show only completed leves	Leves=理符任務#Addon:8337:0	僅顯示已完成的理符任務	
-7729e76342	ChilledLeves/Ui/MainWindow.cs	309	translate	P1	Show Incomplete Only	Incomplete=未達成#Addon:8910:0	僅顯示未達成	
-ed6a9d07f0	ChilledLeves/Ui/MainWindow.cs	323	translate	P1	Show only incomplete leves	Leves=理符任務#Addon:8337:0	僅顯示未達成的理符任務	
+7729e76342	ChilledLeves/Ui/MainWindow.cs	309	translate	P1	Show Incomplete Only	!Incomplete=未達成#Addon:8910:0	僅顯示未完成	
+ed6a9d07f0	ChilledLeves/Ui/MainWindow.cs	323	translate	P1	Show only incomplete leves	Leves=理符任務#Addon:8337:0	僅顯示未完成的理符任務	
 4750fa55f9	ChilledLeves/Ui/MainWindow.cs	333	translate	P1	Reset All Filters	Filters=分類#Addon:7542:0;Filters=顯示設定#Addon:13315:0;Filters=篩選#Addon:16781:0	重設所有篩選	
 ab67d693f8	ChilledLeves/Ui/MainWindow.cs	338	preserve	-				
 5a1b7d6978	ChilledLeves/Ui/MainWindow.cs	361	translate	P1	Clear all active filters		清除所有已套用的篩選	
@@ -669,10 +669,10 @@ a2e01700b3	ChilledLeves/Ui/MainWindow.cs	619	translate	P1	Location	Location=所�
 49c0ede90a	ChilledLeves/Ui/MainWindow.cs	624	internal-id	-	location_table			
 bd46558cd4	ChilledLeves/Ui/MainWindow.cs	626	translate	P1	Starting Zone:	zone=區域#glossary	起始區域：	
 ac652e8982	ChilledLeves/Ui/MainWindow.cs	628	preserve	-	{0}			
-2315030c0e	ChilledLeves/Ui/MainWindow.cs	632	translate	P1	NPC:	NPC=NPC角色#Addon:13149:0	NPC角色：	
+2315030c0e	ChilledLeves/Ui/MainWindow.cs	632	translate	P1	NPC:	NPC=NPC角色#Addon:13149:0	NPC：	
 770a3969a9	ChilledLeves/Ui/MainWindow.cs	635	preserve	-	{0}			
 583f9327fd	ChilledLeves/Ui/MainWindow.cs	647	translate	P1	not valid		無效	
-723aadef49	ChilledLeves/Ui/MainWindow.cs	650	translate	P1	Turnin NPC:	NPC=NPC角色#Addon:13149:0	遞交NPC角色：	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+723aadef49	ChilledLeves/Ui/MainWindow.cs	650	translate	P1	Turnin NPC:	NPC=NPC角色#Addon:13149:0	遞交 NPC：	glossary: turn in=遞交 (Addon:88:0 Hand Over)
 a290526bef	ChilledLeves/Ui/MainWindow.cs	657	preserve	-	{0}			
 47b3e88998	ChilledLeves/Ui/MainWindow.cs	667	preserve	-	{0}			
 90315b3472	ChilledLeves/Ui/MainWindow.cs	676	translate	P1	Status		狀態	
@@ -725,7 +725,7 @@ cf89c6e904	ChilledLeves/Ui/SettingsWindow.cs	179	internal-id	-
 c80a5471ed	ChilledLeves/Ui/SettingsWindow.cs	183	translate	P1	Increase delay between leves	Leves=理符任務#Addon:8337:0	增加理符任務之間的延遲	
 7bcd6f06cf	ChilledLeves/Ui/SettingsWindow.cs	188	internal-id	-				
 7706bfaa8e	ChilledLeves/Ui/SettingsWindow.cs	193	internal-id	-				
-f9988e6752	ChilledLeves/Ui/SettingsWindow.cs	197	translate	P1	Grab multiple leve's from vendor	Leves=理符任務#Addon:8337:0	從NPC角色一次接取多個理符任務	
+f9988e6752	ChilledLeves/Ui/SettingsWindow.cs	197	translate	P1	Grab multiple leve's from vendor	Leves=理符任務#Addon:8337:0	從 NPC 一次接取多個理符任務	
 f675662151	ChilledLeves/Ui/SettingsWindow.cs	209	internal-id	-	Crafting Workshop List			
 19acfaa4f8	ChilledLeves/Ui/SettingsWindow.cs	219	translate	P1	Level	Level=等級#Addon:335:0	等級	
 fb2340ab09	ChilledLeves/Ui/SettingsWindow.cs	220	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
@@ -811,7 +811,7 @@ ee3d637aac	ChilledLeves/Ui/WorkListUi.cs	748	internal-id	-
 7cfbc7cb47	ChilledLeves/Ui/WorkListUi.cs	757	translate	P1	Increase delay between leves	Leves=理符任務#Addon:8337:0	增加理符任務之間的延遲	
 f10f5eeeaa	ChilledLeves/Ui/WorkListUi.cs	762	internal-id	-				
 1df7a39ed6	ChilledLeves/Ui/WorkListUi.cs	767	internal-id	-				
-8b8808ddf7	ChilledLeves/Ui/WorkListUi.cs	771	translate	P1	Grab multiple leve's from vendor	Leves=理符任務#Addon:8337:0	從NPC角色一次接取多個理符任務	
+8b8808ddf7	ChilledLeves/Ui/WorkListUi.cs	771	translate	P1	Grab multiple leve's from vendor	Leves=理符任務#Addon:8337:0	從 NPC 一次接取多個理符任務	
 98594ffd02	ChilledLeves/Ui/WorkListUi.cs	776	internal-id	-				
 101c7dae0d	ChilledLeves/Ui/WorkListUi.cs	781	internal-id	-				
 70dde10422	ChilledLeves/Ui/WorkListUi.cs	785	translate	P1	Repeat Last Leve	Leves=理符任務#Addon:8337:0	重複最後一個理符任務	
@@ -824,7 +824,7 @@ d232e985e4	ChilledLeves/Ui/WorkListUi.cs	833	translate	P1	Does not include Final
 11019ca834	ChilledLeves/Ui/WorkListUi.cs	847	translate	P1	"Exports the items you need as a ""Final Items"" list. \n"	!Exports=出口#Addon:15263:0;Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0	將所需道具匯出為「成品」清單。\n	
 d1637f55b1	ChilledLeves/Ui/WorkListUi.cs	848	translate	P1	Does not include Pre-Crafts		不含半成品	glossary: pre-craft=半成品
 4c7a73ba47	ChilledLeves/Ui/WorkListUi.cs	861	translate	P1	Copy Teamcraft Link		複製 Teamcraft 連結	
-e582cc8c09	ChilledLeves/Ui/WorkListUi.cs	904	translate	P1	Save and load worklists from JSON files		從 JSON 檔案儲存和載入工作清單	
+e582cc8c09	ChilledLeves/Ui/WorkListUi.cs	904	translate	P1	Save and load worklists from JSON files		以 JSON 檔案儲存和載入工作清單	
 9a4173acd8	ChilledLeves/Ui/WorkListUi.cs	920	internal-id	-	ImportExportTabs			
 55fef0226e	ChilledLeves/Ui/WorkListUi.cs	923	translate	P1	Active Worklist	worklist=工作清單#glossary	目前的工作清單	
 5310d7a487	ChilledLeves/Ui/WorkListUi.cs	930	translate	P1	Saved Worklists		已儲存的工作清單	
@@ -835,7 +835,7 @@ e49052723f	ChilledLeves/Ui/WorkListUi.cs	953	translate	P1	Active Worklist	workli
 fca848c335	ChilledLeves/Ui/WorkListUi.cs	967	translate	P1	Import		匯入	
 064dbceb95	ChilledLeves/Ui/WorkListUi.cs	983	translate	P1	Import Confirmation		匯入確認	
 0f316b8235	ChilledLeves/Ui/WorkListUi.cs	987	translate	P1	This will replace your current worklist. Are you sure?	worklist=工作清單#glossary	這會取代目前的工作清單。確定嗎？	
-87cfd1da4e	ChilledLeves/Ui/WorkListUi.cs	991	translate	P1	Importing: {0} ({1} items)		匯入中：{0}（{1} 個道具）	
+87cfd1da4e	ChilledLeves/Ui/WorkListUi.cs	991	translate	P1	Importing: {0} ({1} items)		匯入中：{0}（{1} 個項目）	
 2007f11308	ChilledLeves/Ui/WorkListUi.cs	1005	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
 ddb12f6c66	ChilledLeves/Ui/WorkListUi.cs	1014	translate	P1	Import		匯入	
 d3c54a30d4	ChilledLeves/Ui/WorkListUi.cs	1030	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
@@ -843,7 +843,7 @@ d3c54a30d4	ChilledLeves/Ui/WorkListUi.cs	1030	translate	P1	Cancel	Cancel=取消#
 f5d31a8ebd	ChilledLeves/Ui/WorkListUi.cs	1056	internal-id	-	Import Confirmation			
 e8eca57178	ChilledLeves/Ui/WorkListUi.cs	1061	translate	P1	Clipboard Import Confirmation		剪貼簿匯入確認	
 57718ba9fb	ChilledLeves/Ui/WorkListUi.cs	1065	translate	P1	This will replace your current worklist with data from clipboard. Continue?	worklist=工作清單#glossary	這會以剪貼簿的資料取代目前的工作清單。要繼續嗎？	
-1ce340549b	ChilledLeves/Ui/WorkListUi.cs	1069	translate	P1	Importing: {0} ({1} items)		匯入中：{0}（{1} 個道具）	
+1ce340549b	ChilledLeves/Ui/WorkListUi.cs	1069	translate	P1	Importing: {0} ({1} items)		匯入中：{0}（{1} 個項目）	
 8b7577b869	ChilledLeves/Ui/WorkListUi.cs	1083	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
 7c423ec17c	ChilledLeves/Ui/WorkListUi.cs	1092	translate	P1	Import		匯入	
 f005a4d1f7	ChilledLeves/Ui/WorkListUi.cs	1107	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
@@ -893,8 +893,8 @@ eade8e77c2	ChilledLeves/Ui/WorkListUi.cs	1540	internal-id	-
 5916a19782	ChilledLeves/Ui/WorkListUi.cs	1553	translate	P1	Clear		清除	
 faa5b74586	ChilledLeves/Ui/WorkListUi.cs	1563	translate	P1	Clear current worklist and start a new one	worklist=工作清單#glossary	清除目前的工作清單並建立新的	
 b6b7fd196c	ChilledLeves/Ui/WorkListUi.cs	1571	translate	P1	Save New Worklist	worklist=工作清單#glossary	儲存新的工作清單	
-2c9a7f4893	ChilledLeves/Ui/WorkListUi.cs	1571	translate	P1	Save Changes	Save Changes=保存修改#Addon:5541:0	保存修改	
-327e124ede	ChilledLeves/Ui/WorkListUi.cs	1611	translate	P1	Worklist is empty. Add items before saving.	worklist=工作清單#glossary	工作清單是空的。請先加入道具再儲存。	
+2c9a7f4893	ChilledLeves/Ui/WorkListUi.cs	1571	translate	P1	Save Changes	!Save Changes=保存修改#Addon:5541:0	儲存變更	
+327e124ede	ChilledLeves/Ui/WorkListUi.cs	1611	translate	P1	Worklist is empty. Add items before saving.	worklist=工作清單#glossary	工作清單是空的。請先加入項目再儲存。	
 d5c8095474	ChilledLeves/Ui/WorkListUi.cs	1615	translate	P1	Enter a name for the worklist to save	worklist=工作清單#glossary	輸入要儲存的工作清單名稱	
 190364ca8f	ChilledLeves/Ui/WorkListUi.cs	1632	translate	P1	Create New List	!Create New=新建肖像#Addon:14669:0	建立新清單	
 5821e65b2a	ChilledLeves/Ui/WorkListUi.cs	1644	translate	P1	Create New List	!Create New=新建肖像#Addon:14669:0	建立新清單	
@@ -908,7 +908,7 @@ f25f002ac4	ChilledLeves/Ui/WorkListUi.cs	1671	translate	P1	Copy a worklist in JS
 b38d9beb6a	ChilledLeves/Ui/WorkListUi.cs	1720	translate	P1	Export Current Worklist to Clipboard	worklist=工作清單#glossary	將目前的工作清單匯出到剪貼簿	
 433e5f3e66	ChilledLeves/Ui/WorkListUi.cs	1735	translate	P1	Copy Worklist as JSON	worklist=工作清單#glossary	以 JSON 複製工作清單	
 e04ec22aff	ChilledLeves/Ui/WorkListUi.cs	1751	translate	P1	Copy as formatted JSON for sharing with others		複製為格式化的 JSON，以便與他人分享	
-416d14092b	ChilledLeves/Ui/WorkListUi.cs	1755	translate	P1	Add items to your worklist first	worklist=工作清單#glossary	請先將道具加入工作清單	
+416d14092b	ChilledLeves/Ui/WorkListUi.cs	1755	translate	P1	Add items to your worklist first	worklist=工作清單#glossary	請先將項目加入工作清單	
 ca16081573	ChilledLeves/Ui/WorkListUi.cs	1767	translate	P1	Saved Worklists		已儲存的工作清單	
 4395b533a9	ChilledLeves/Ui/WorkListUi.cs	1772	translate	P1	Saved Worklists		已儲存的工作清單	
 91c5d03c54	ChilledLeves/Ui/WorkListUi.cs	1775	translate	P1	Open Folder	folder=資料夾#glossary	開啟資料夾	
