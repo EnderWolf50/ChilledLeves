@@ -497,7 +497,7 @@ b72d57cb89	ChilledLeves/Ui/DebugWindow.cs	724	translate	P2	Gathering [Gathering4
 bfba4dc7b3	ChilledLeves/Ui/DebugWindow.cs	746	translate	P2	Node ID: {0}	ID=編號#Addon:1897:0;node=採集點#glossary	採集點編號：{0}	
 e785693c39	ChilledLeves/Ui/DebugWindow.cs	747	translate	P2	Type: {0}		類型：{0}	
 1f4cc8934f	ChilledLeves/Ui/DebugWindow.cs	754	translate	P2	{0} ID: ({1})	ID=編號#Addon:1897:0	{0} 編號：({1})	
-07ada80785	ChilledLeves/Ui/DebugWindow.cs	755	translate	P2	Gathering Chance: {0} | Boon %%: {1}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;boon=恩惠#glossary	採集機率：{0} | 額外獲得 %%：{1}	
+07ada80785	ChilledLeves/Ui/DebugWindow.cs	755	translate	P2	Gathering Chance: {0} | Boon %%: {1}	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Gathering=採集#AchievementCategory:56:0;!boon=恩惠#glossary	採集機率：{0} | 額外獲得 %%：{1}	
 d99008add5	ChilledLeves/Ui/DebugWindow.cs	757	translate	P2	Select		選擇	
 5d07f9daca	ChilledLeves/Ui/DebugWindow.cs	786	translate	P2	Update Item List	!Item List=展品列表#Addon:6985:0;Item=道具#Addon:355:0	更新道具清單	
 eb5881c8f2	ChilledLeves/Ui/DebugWindow.cs	824	translate	P2	- - - All Items - - - 	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Items=道具#AchievementKind:4:0	- - - 所有道具 - - - 	
