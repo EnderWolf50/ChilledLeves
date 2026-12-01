@@ -2,7 +2,7 @@
   "Author": "Ice",
   "Name": "Chilled Leves",
   "Punchline": "聽說你喜歡加冰的理符任務。",
-  "Description": "理符任務小幫手，讓你選擇想做哪些理符任務，並幫你遞交。順帶一提，你必須安裝 NAVMESH。",
+  "Description": "理符任務小幫手，讓你選擇想做哪些理符任務，並幫你繳交。順帶一提，你必須安裝 NAVMESH。",
   "ApplicableVersion": "any",
   "Tags": [
     "Leves",

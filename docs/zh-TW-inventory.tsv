@@ -1,7 +1,7 @@
 id	file	line	state	priority	en	terms	zh	note
 b393ba8ba3	ChilledLeves/ChilledLeves.cs	13	preserve	-	ChilledLeves			
 2a7c98d322	ChilledLeves/ChilledLeves.cs	79	preserve	-	/chilledleves			
-22e448d702	ChilledLeves/ChilledLeves.cs	79	translate	P0	Open plugin interface\n/chilledleves add [leveID] [amount] - adds the leveID/amount to worklist\n/chilledleves clear - clears the worklist \n/chilledleves start | stop - starts/stops the turnin process\n/chilledleves s|settings - Opens the worklist menu\n/leveitalone - alias	plugin=插件#glossary;worklist=工作清單#glossary	開啟插件介面\n/chilledleves add [leveID] [amount] - 將 leveID/數量加入工作清單\n/chilledleves clear - 清空工作清單 \n/chilledleves start | stop - 開始/停止遞交流程\n/chilledleves s|settings - 開啟工作清單選單\n/leveitalone - 別名	
+22e448d702	ChilledLeves/ChilledLeves.cs	79	translate	P0	Open plugin interface\n/chilledleves add [leveID] [amount] - adds the leveID/amount to worklist\n/chilledleves clear - clears the worklist \n/chilledleves start | stop - starts/stops the turnin process\n/chilledleves s|settings - Opens the worklist menu\n/leveitalone - alias	plugin=插件#glossary;worklist=工作清單#glossary	開啟插件介面\n/chilledleves add [leveID] [amount] - 將 leveID/數量加入工作清單\n/chilledleves clear - 清空工作清單 \n/chilledleves start | stop - 開始/停止繳交流程\n/chilledleves s|settings - 開啟工作清單選單\n/leveitalone - 別名	
 6980efdb3b	ChilledLeves/ChilledLeves.cs	80	preserve	-	/leveitalone			
 6481be6832	ChilledLeves/ChilledLeves.cs	110	preserve	-				
 d885f79e96	ChilledLeves/ChilledLeves.cs	118	preserve	-	d			
@@ -20,7 +20,7 @@ b06d8c8cb8	ChilledLeves/ChilledLeves.cs	175	log	-	Sopping the turnin process
 7ae901a3e0	ChilledLeves/ChilledLeves.cs	180	log	-	Length of array is: {0} & no matching description. Can't do command			
 84047fcfb2	ChilledLeves/ChilledLeves.cs	181	log	-	Command: -{0}- args?:-{1}-	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0		
 46e3056b91	ChilledLeves/ChilledLeves.json	4	hardcoded	P0	I heard you like your leves on the rocks.	Leves=理符任務#Addon:8337:0	聽說你喜歡加冰的理符任務。	
-8537153eee	ChilledLeves/ChilledLeves.json	5	hardcoded	P0	A leve helper that lets you select which ones you want to do, and help turn them in for you. YOU NEED NAVMESH INSTALLED AS AN FYI.	Leves=理符任務#Addon:8337:0	理符任務小幫手，讓你選擇想做哪些理符任務，並幫你遞交。順帶一提，你必須安裝 NAVMESH。	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+8537153eee	ChilledLeves/ChilledLeves.json	5	hardcoded	P0	A leve helper that lets you select which ones you want to do, and help turn them in for you. YOU NEED NAVMESH INSTALLED AS AN FYI.	Leves=理符任務#Addon:8337:0	理符任務小幫手，讓你選擇想做哪些理符任務，並幫你繳交。順帶一提，你必須安裝 NAVMESH。	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 e9abf151e8	ChilledLeves/Config.cs	59	preserve	-				
 6b3e820e8d	ChilledLeves/Config.cs	62	preserve	-	Gontrant			
 08ef52f9fd	ChilledLeves/Config.cs	63	preserve	-	New Gridania	New Gridania=格里達尼亞新街#PlaceName:52:0		
@@ -328,7 +328,7 @@ c0b091b333	ChilledLeves/Ui/AlertSettings.cs	208	preserve	-	(?)
 0b52c5c976	ChilledLeves/Ui/AlertSettings.cs	216	internal-id	-				
 d0ebd54d1d	ChilledLeves/Ui/AlertWindow.cs	12	translate	P0	Notification Alert | Chilled Leves 	!Leves=理符任務#Addon:8337:0	通知提醒 | Chilled Leves 	
 bc3b73ebdd	ChilledLeves/Ui/AlertWindow.cs	24	translate	P1	HEY! You've hit the threshold for the alert on this character for leves! \n	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Leves=理符任務#Addon:8337:0	嘿！這個角色的理符任務已達到提醒門檻！\n	
-3bb541509f	ChilledLeves/Ui/AlertWindow.cs	25	translate	P1	"This is just a nice little pop-up saying "" Hey, you should really turn these in before you cap out"""		這只是個小提醒視窗，告訴你「嘿，你真的該在達到上限前把這些遞交掉」	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+3bb541509f	ChilledLeves/Ui/AlertWindow.cs	25	translate	P1	"This is just a nice little pop-up saying "" Hey, you should really turn these in before you cap out"""		這只是個小提醒視窗，告訴你「嘿，你真的該在達到上限前把這些繳交掉」	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 f01196fe8c	ChilledLeves/Ui/AlertWindow.cs	27	translate	P1	Current Leve Amount: {0} / 100	Leves=理符任務#Addon:8337:0	目前理符任務數量：{0} / 100	
 6928d93889	ChilledLeves/Ui/AlertWindow.cs	28	translate	P1	Hide Popup		隱藏提醒視窗	
 66be3ed739	ChilledLeves/Ui/DebugWindow.cs	25	translate	P0	Chilled Leves Debug {0} 	!Leves=理符任務#Addon:8337:0	Chilled Leves 偵錯 {0} 	
@@ -363,13 +363,13 @@ e781f6aed8	ChilledLeves/Ui/DebugWindow.cs	92	translate	P2	Weaver: {0}	Weaver=裁
 fad1efd5e7	ChilledLeves/Ui/DebugWindow.cs	106	internal-id	-				
 e903ea2ead	ChilledLeves/Ui/DebugWindow.cs	109	translate	P2	Leve: {0} | Dict Value: {1}	Leves=理符任務#Addon:8337:0	理符任務：{0} | 字典值：{1}	
 b99333a69c	ChilledLeves/Ui/DebugWindow.cs	112	preserve	-	{0}			
-39435643d9	ChilledLeves/Ui/DebugWindow.cs	114	translate	P2	Pandora's Box: Auto-Select Turnin: {0}	!Pandora's Box=潘朵拉魔盒#Action:40326:0	Pandora's Box：自動選擇遞交：{0}	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+39435643d9	ChilledLeves/Ui/DebugWindow.cs	114	translate	P2	Pandora's Box: Auto-Select Turnin: {0}	!Pandora's Box=潘朵拉魔盒#Action:40326:0	Pandora's Box：自動選擇繳交：{0}	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 3111f39a30	ChilledLeves/Ui/DebugWindow.cs	114	internal-id	-	Auto-select Turn-ins	Turn=回合#Addon:3603:0;Turn=行動次數#Addon:7153:0		
-2c8dfe821a	ChilledLeves/Ui/DebugWindow.cs	116	translate	P2	Toggle Auto-Select Turn-ins	!Turn=回合#Addon:3603:0;!Turn=行動次數#Addon:7153:0	切換自動選擇遞交	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+2c8dfe821a	ChilledLeves/Ui/DebugWindow.cs	116	translate	P2	Toggle Auto-Select Turn-ins	!Turn=回合#Addon:3603:0;!Turn=行動次數#Addon:7153:0	切換自動選擇繳交	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 24920ad806	ChilledLeves/Ui/DebugWindow.cs	118	internal-id	-	Auto-select Turn-ins	Turn=回合#Addon:3603:0;Turn=行動次數#Addon:7153:0		
-b8ec64da40	ChilledLeves/Ui/DebugWindow.cs	120	translate	P2	Toggle Auto-Select Turn-ins Config	!Turn=回合#Addon:3603:0;!Turn=行動次數#Addon:7153:0	切換自動選擇遞交設定	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+b8ec64da40	ChilledLeves/Ui/DebugWindow.cs	120	translate	P2	Toggle Auto-Select Turn-ins Config	!Turn=回合#Addon:3603:0;!Turn=行動次數#Addon:7153:0	切換自動選擇繳交設定	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 1415035a04	ChilledLeves/Ui/DebugWindow.cs	122	internal-id	-	Auto-select Turn-ins	Turn=回合#Addon:3603:0;Turn=行動次數#Addon:7153:0		
-d359d1dd4b	ChilledLeves/Ui/DebugWindow.cs	124	translate	P2	Pandora's Box: Auto-Select Turnin: {0}	!Pandora's Box=潘朵拉魔盒#Action:40326:0	Pandora's Box：自動選擇遞交：{0}	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+d359d1dd4b	ChilledLeves/Ui/DebugWindow.cs	124	translate	P2	Pandora's Box: Auto-Select Turnin: {0}	!Pandora's Box=潘朵拉魔盒#Action:40326:0	Pandora's Box：自動選擇繳交：{0}	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 698cf480ac	ChilledLeves/Ui/DebugWindow.cs	124	internal-id	-	Auto-select Turn-ins	Turn=回合#Addon:3603:0;Turn=行動次數#Addon:7153:0		
 d6edd758ca	ChilledLeves/Ui/DebugWindow.cs	124	preserve	-	AutoConfirm			
 92e1d63f2a	ChilledLeves/Ui/DebugWindow.cs	130	translate	P2	Copy zoneID		複製 zoneID	
@@ -410,7 +410,7 @@ d1f94b34b6	ChilledLeves/Ui/DebugWindow.cs	298	preserve	-
 cacd5b25e5	ChilledLeves/Ui/DebugWindow.cs	299	preserve	-				
 2caca50fad	ChilledLeves/Ui/DebugWindow.cs	300	preserve	-				
 407a635ef6	ChilledLeves/Ui/DebugWindow.cs	311	internal-id	-				
-235d92565f	ChilledLeves/Ui/DebugWindow.cs	317	translate	P2	Turnin NPC Search	NPC=NPC角色#Addon:13149:0	遞交 NPC 搜尋	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+235d92565f	ChilledLeves/Ui/DebugWindow.cs	317	translate	P2	Turnin NPC Search	NPC=NPC角色#Addon:13149:0	繳交 NPC 搜尋	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 f492e2a1c2	ChilledLeves/Ui/DebugWindow.cs	323	internal-id	-				
 73180c91ad	ChilledLeves/Ui/DebugWindow.cs	328	translate	P2	Leve NPC Search	NPC=NPC角色#Addon:13149:0;Leves=理符任務#Addon:8337:0	理符任務 NPC 搜尋	
 a812a4616d	ChilledLeves/Ui/DebugWindow.cs	334	internal-id	-				
@@ -427,16 +427,16 @@ a98ae6eb8b	ChilledLeves/Ui/DebugWindow.cs	369	preserve	-	LeveID
 7b3d707118	ChilledLeves/Ui/DebugWindow.cs	371	translate	P2	Level	Level=等級#Addon:335:0	等級	
 808ce6766e	ChilledLeves/Ui/DebugWindow.cs	372	preserve	-	JobType			
 b78aee82b9	ChilledLeves/Ui/DebugWindow.cs	373	translate	P2	Leve Vendor Name	Leves=理符任務#Addon:8337:0	理符任務 NPC 名稱	
-cb62e0407a	ChilledLeves/Ui/DebugWindow.cs	374	translate	P2	Leve Turnin Vendor Name	Leves=理符任務#Addon:8337:0	理符任務遞交 NPC 名稱	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+cb62e0407a	ChilledLeves/Ui/DebugWindow.cs	374	translate	P2	Leve Turnin Vendor Name	Leves=理符任務#Addon:8337:0	理符任務繳交 NPC 名稱	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 5b0e1585f3	ChilledLeves/Ui/DebugWindow.cs	375	translate	P2	Zone Start	zone=區域#glossary	起始區域	
 81082487dc	ChilledLeves/Ui/DebugWindow.cs	376	translate	P2	Zone End	zone=區域#glossary	結束區域	
 df284a6ff7	ChilledLeves/Ui/DebugWindow.cs	377	translate	P2	Leve Cost	Cost=費用#Addon:857:0;Cost=所需探險幣#Addon:2335:0;Cost=召喚點#Addon:9603:0;Cost=必要經費#Addon:14348:0;Leves=理符任務#Addon:8337:0	理符任務費用	
 fdcc26b853	ChilledLeves/Ui/DebugWindow.cs	378	translate	P2	EXP Reward	EXP Reward=報酬經驗值#Addon:3676:0	報酬經驗值	
 c967fe2e08	ChilledLeves/Ui/DebugWindow.cs	379	translate	P2	Gil Reward	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0;Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	Gil 報酬	
 2f1665c08a	ChilledLeves/Ui/DebugWindow.cs	380	translate	P2	Item Name	item name=道具名#Addon:3635:0	道具名	
-5dcfdfbccf	ChilledLeves/Ui/DebugWindow.cs	381	translate	P2	Turnin Amount		遞交數量	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+5dcfdfbccf	ChilledLeves/Ui/DebugWindow.cs	381	translate	P2	Turnin Amount		繳交數量	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 333336a8c7	ChilledLeves/Ui/DebugWindow.cs	382	translate	P2	Current Amount		目前數量	
-4b745c2b21	ChilledLeves/Ui/DebugWindow.cs	399	translate	P2	Not a valid turnin vendor!		不是有效的遞交 NPC！	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+4b745c2b21	ChilledLeves/Ui/DebugWindow.cs	399	translate	P2	Not a valid turnin vendor!		不是有效的繳交 NPC！	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 8fe2c69518	ChilledLeves/Ui/DebugWindow.cs	401	preserve	-				
 a1b2837010	ChilledLeves/Ui/DebugWindow.cs	449	preserve	-	{0}			
 de53d28ee4	ChilledLeves/Ui/DebugWindow.cs	454	translate	P2	Amount that is currently set to run		目前設定要執行的數量	
@@ -535,7 +535,7 @@ dc1152643f	ChilledLeves/Ui/GatherModeUi.cs	272	internal-id	-	Crafting Workshop L
 482645c12e	ChilledLeves/Ui/GatherModeUi.cs	276	translate	P1	Complete?	Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;Complete=圓滿達成#Addon:3930:0;Complete=結束#Addon:6167:0;Complete=已達成#Addon:8909:0;Complete=達成#Addon:12441:0	已完成？	
 34e2c11fe9	ChilledLeves/Ui/GatherModeUi.cs	277	translate	P1	Level	Level=等級#Addon:335:0	等級	
 3d503724f2	ChilledLeves/Ui/GatherModeUi.cs	278	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
-651135559d	ChilledLeves/Ui/GatherModeUi.cs	279	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	遞交道具	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+651135559d	ChilledLeves/Ui/GatherModeUi.cs	279	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	繳交道具	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 1d6ecdbee7	ChilledLeves/Ui/GatherModeUi.cs	280	translate	P1	Need	Need=需求#Addon:390:0	需求	
 2bd00b6e68	ChilledLeves/Ui/GatherModeUi.cs	281	translate	P1	Have		持有	
 2f31afe620	ChilledLeves/Ui/GatherModeUi.cs	282	translate	P1	Triple?		三倍？	
@@ -544,7 +544,7 @@ fcdf8bb4a0	ChilledLeves/Ui/GatherModeUi.cs	296	translate	P1	Prio		優先
 45b18ea8d2	ChilledLeves/Ui/GatherModeUi.cs	297	translate	P1	Complete?	Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;Complete=圓滿達成#Addon:3930:0;Complete=結束#Addon:6167:0;Complete=已達成#Addon:8909:0;Complete=達成#Addon:12441:0	已完成？	
 f9c8f46b06	ChilledLeves/Ui/GatherModeUi.cs	298	translate	P1	Level	Level=等級#Addon:335:0	等級	
 ecd5b72990	ChilledLeves/Ui/GatherModeUi.cs	299	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
-020ff37db3	ChilledLeves/Ui/GatherModeUi.cs	300	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	遞交道具	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+020ff37db3	ChilledLeves/Ui/GatherModeUi.cs	300	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	繳交道具	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 c00f4b1615	ChilledLeves/Ui/GatherModeUi.cs	301	translate	P1	Need	Need=需求#Addon:390:0	需求	
 e066adb2b0	ChilledLeves/Ui/GatherModeUi.cs	302	translate	P1	Have		持有	
 bd9e05bbed	ChilledLeves/Ui/GatherModeUi.cs	303	translate	P1	Triple?		三倍？	
@@ -672,7 +672,7 @@ ac652e8982	ChilledLeves/Ui/MainWindow.cs	628	preserve	-	{0}
 2315030c0e	ChilledLeves/Ui/MainWindow.cs	632	translate	P1	NPC:	NPC=NPC角色#Addon:13149:0	NPC：	
 770a3969a9	ChilledLeves/Ui/MainWindow.cs	635	preserve	-	{0}			
 583f9327fd	ChilledLeves/Ui/MainWindow.cs	647	translate	P1	not valid		無效	
-723aadef49	ChilledLeves/Ui/MainWindow.cs	650	translate	P1	Turnin NPC:	NPC=NPC角色#Addon:13149:0	遞交 NPC：	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+723aadef49	ChilledLeves/Ui/MainWindow.cs	650	translate	P1	Turnin NPC:	NPC=NPC角色#Addon:13149:0	繳交 NPC：	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 a290526bef	ChilledLeves/Ui/MainWindow.cs	657	preserve	-	{0}			
 47b3e88998	ChilledLeves/Ui/MainWindow.cs	667	preserve	-	{0}			
 90315b3472	ChilledLeves/Ui/MainWindow.cs	676	translate	P1	Status		狀態	
@@ -730,14 +730,14 @@ f675662151	ChilledLeves/Ui/SettingsWindow.cs	209	internal-id	-	Crafting Workshop
 19acfaa4f8	ChilledLeves/Ui/SettingsWindow.cs	219	translate	P1	Level	Level=等級#Addon:335:0	等級	
 fb2340ab09	ChilledLeves/Ui/SettingsWindow.cs	220	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
 0025d778aa	ChilledLeves/Ui/SettingsWindow.cs	221	translate	P1	Run Amount		執行次數	
-debbe1fd5b	ChilledLeves/Ui/SettingsWindow.cs	222	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	遞交道具	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+debbe1fd5b	ChilledLeves/Ui/SettingsWindow.cs	222	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	繳交道具	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 b3df493f6c	ChilledLeves/Ui/SettingsWindow.cs	223	translate	P1	Need	Need=需求#Addon:390:0	需求	
 8ec49f9dc4	ChilledLeves/Ui/SettingsWindow.cs	224	translate	P1	Have?		持有？	
 e36bbfd339	ChilledLeves/Ui/SettingsWindow.cs	242	internal-id	-	Crafting Workshop List			
 b744c08e90	ChilledLeves/Ui/SettingsWindow.cs	252	translate	P1	Level	Level=等級#Addon:335:0	等級	
 e9a11dda9f	ChilledLeves/Ui/SettingsWindow.cs	253	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
 130bc1f92a	ChilledLeves/Ui/SettingsWindow.cs	254	translate	P1	Run Amount		執行次數	
-3ef7a971ec	ChilledLeves/Ui/SettingsWindow.cs	255	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	遞交道具	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+3ef7a971ec	ChilledLeves/Ui/SettingsWindow.cs	255	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	繳交道具	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 3897ec70f8	ChilledLeves/Ui/SettingsWindow.cs	256	translate	P1	Need	Need=需求#Addon:390:0	需求	
 4ba4b2bc43	ChilledLeves/Ui/SettingsWindow.cs	257	translate	P1	Have?		持有？	
 327039a2aa	ChilledLeves/Ui/SettingsWindow.cs	285	preserve	-	{0}			
@@ -853,7 +853,7 @@ daff7d2f82	ChilledLeves/Ui/WorkListUi.cs	1131	internal-id	-	Clipboard Import Con
 da580d9d6a	ChilledLeves/Ui/WorkListUi.cs	1160	translate	P1	Level	Level=等級#Addon:335:0	等級	
 b704d9def2	ChilledLeves/Ui/WorkListUi.cs	1161	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
 c9f5a07392	ChilledLeves/Ui/WorkListUi.cs	1162	translate	P1	Run Amount		執行次數	
-8a9b76a372	ChilledLeves/Ui/WorkListUi.cs	1163	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	遞交道具	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+8a9b76a372	ChilledLeves/Ui/WorkListUi.cs	1163	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	繳交道具	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 447e05aa8b	ChilledLeves/Ui/WorkListUi.cs	1164	translate	P1	Need	Need=需求#Addon:390:0	需求	
 71053f1f05	ChilledLeves/Ui/WorkListUi.cs	1165	translate	P1	Have		持有	
 87a2593477	ChilledLeves/Ui/WorkListUi.cs	1166	translate	P1	Remove		移除	
@@ -861,7 +861,7 @@ c9f5a07392	ChilledLeves/Ui/WorkListUi.cs	1162	translate	P1	Run Amount		執行次
 d260ad67d3	ChilledLeves/Ui/WorkListUi.cs	1183	translate	P1	Level	Level=等級#Addon:335:0	等級	
 18cc4bf740	ChilledLeves/Ui/WorkListUi.cs	1184	translate	P1	Leve Name	Leves=理符任務#Addon:8337:0	理符任務名稱	
 d3a4f2c354	ChilledLeves/Ui/WorkListUi.cs	1185	translate	P1	Run Amount		執行次數	
-ed758d8179	ChilledLeves/Ui/WorkListUi.cs	1186	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	遞交道具	glossary: turn in=遞交 (Addon:88:0 Hand Over)
+ed758d8179	ChilledLeves/Ui/WorkListUi.cs	1186	translate	P1	Item Turnin	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	繳交道具	glossary: turn in=繳交 (Addon:88:0 Hand Over)
 872c7e5148	ChilledLeves/Ui/WorkListUi.cs	1187	translate	P1	Need	Need=需求#Addon:390:0	需求	
 3ce7a3a56a	ChilledLeves/Ui/WorkListUi.cs	1188	translate	P1	Have		持有	
 1969121919	ChilledLeves/Ui/WorkListUi.cs	1189	translate	P1	Remove		移除	
