@@ -509,7 +509,7 @@ d9bb5aef53	ChilledLeves/Ui/DebugWindow.cs	837	translate	P2	Item ID: {0} | Amount
 693e4b3886	ChilledLeves/Ui/DebugWindow.cs	859	log	-	Ingrediant[{0}]			
 64897958a2	ChilledLeves/Ui/DebugWindow.cs	870	log	-	Ingrediant: {0} exist currently, updating amount			
 a645e512ab	ChilledLeves/Ui/DebugWindow.cs	875	log	-	Ingrediant: {0} does not exist, adding to list			
-4fdcbe7a3a	ChilledLeves/Ui/GatherModeUi.cs	16	preserve	-	Priority Leve Grind Window {0} 			window or mode name
+4fdcbe7a3a	ChilledLeves/Ui/GatherModeUi.cs	16	translate	P0	Priority Leve Grind Window {0} 	!Leve=理符任務#Addon:8337:0	優先刷理符視窗 {0} 	
 ea1fc61659	ChilledLeves/Ui/GatherModeUi.cs	66	preserve	-	Lv.			
 c60e4bc094	ChilledLeves/Ui/GatherModeUi.cs	66	translate	P1	All Leves Complete	Leves=理符任務#Addon:8337:0;Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;Complete=圓滿達成#Addon:3930:0;Complete=結束#Addon:6167:0;Complete=已達成#Addon:8909:0;Complete=達成#Addon:12441:0	所有理符任務已完成	wrapped at use: ChilledLeves/Ui/GatherModeUi.cs:750 stored in RunUntilSelected; translated where the combo draws it
 fad636ef23	ChilledLeves/Ui/GatherModeUi.cs	66	translate	P1	Just Because		沒有理由	wrapped at use: ChilledLeves/Ui/GatherModeUi.cs:750 stored in RunUntilSelected; translated where the combo draws it
@@ -604,7 +604,7 @@ d340248d4d	ChilledLeves/Ui/MainWindow.cs	177	translate	P1	Press the button to co
 698c15fcb8	ChilledLeves/Ui/MainWindow.cs	189	translate	P1	Start		開始	
 61d10a6003	ChilledLeves/Ui/MainWindow.cs	198	translate	P1	Stop		停止	
 7bea9e0a56	ChilledLeves/Ui/MainWindow.cs	205	translate	P1	Open Worklist	worklist=工作清單#glossary	開啟工作清單	
-2a32157d25	ChilledLeves/Ui/MainWindow.cs	209	translate	P1	Open Priority Leve Grind	!Leves=理符任務#Addon:8337:0	開啟 Priority Leve Grind	
+2a32157d25	ChilledLeves/Ui/MainWindow.cs	209	translate	P1	Open Priority Leve Grind	!Leves=理符任務#Addon:8337:0	開啟優先刷理符	
 34d38c1cae	ChilledLeves/Ui/MainWindow.cs	219	translate	P1	Use Ice Theme	Ice=冰#Addon:248:0	使用冰主題	
 74b1d238b1	ChilledLeves/Ui/MainWindow.cs	225	preserve	-	(?)			
 13a3090976	ChilledLeves/Ui/MainWindow.cs	229	translate	P1	Toggle between custom ice theme and Dalamud's default theme	Dalamud=Dalamud#glossary	在自訂冰主題與 Dalamud 預設主題之間切換	
@@ -704,17 +704,17 @@ d16a40a33a	ChilledLeves/Ui/SettingsWindow.cs	18	translate	P0	Worklist Window {0}
 a9932c06c3	ChilledLeves/Ui/SettingsWindow.cs	42	translate	P1	Worklist Planner	worklist=工作清單#glossary	工作清單規劃	
 f1aaf7cffc	ChilledLeves/Ui/SettingsWindow.cs	70	translate	P1	Main Window		主視窗	
 835678aa6e	ChilledLeves/Ui/SettingsWindow.cs	71	translate	P1	Worklist Window	worklist=工作清單#glossary	工作清單視窗	
-a0758fb9eb	ChilledLeves/Ui/SettingsWindow.cs	72	preserve	-	Priority Leve Grind Window			window or mode name
+a0758fb9eb	ChilledLeves/Ui/SettingsWindow.cs	72	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 4a06df1df2	ChilledLeves/Ui/SettingsWindow.cs	76	translate	P1	Main Window		主視窗	
 c9f0ac8d4f	ChilledLeves/Ui/SettingsWindow.cs	83	translate	P1	Worklist Window	worklist=工作清單#glossary	工作清單視窗	
-511d4487c6	ChilledLeves/Ui/SettingsWindow.cs	90	preserve	-	Priority Leve Grind Window			window or mode name
+511d4487c6	ChilledLeves/Ui/SettingsWindow.cs	90	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 07444dcee8	ChilledLeves/Ui/SettingsWindow.cs	98	translate	P1	Allowances: {0}/100 | Next in: {1:hh\\:mm\\:ss}	Allowances=受理限額#Addon:456:0	受理限額：{0}/100 | 下次增加：{1:hh\\:mm\\:ss}	
 fd8dabe247	ChilledLeves/Ui/SettingsWindow.cs	115	translate	P1	Main Window		主視窗	
 7300132650	ChilledLeves/Ui/SettingsWindow.cs	116	translate	P1	Worklist Window	worklist=工作清單#glossary	工作清單視窗	
-ef32b12a0e	ChilledLeves/Ui/SettingsWindow.cs	117	preserve	-	Priority Leve Grind Window			window or mode name
+ef32b12a0e	ChilledLeves/Ui/SettingsWindow.cs	117	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 788fef7ac8	ChilledLeves/Ui/SettingsWindow.cs	121	translate	P1	Main Window		主視窗	
 44ea01378c	ChilledLeves/Ui/SettingsWindow.cs	128	translate	P1	Worklist Window	worklist=工作清單#glossary	工作清單視窗	
-9d7ce95aaa	ChilledLeves/Ui/SettingsWindow.cs	135	preserve	-	Priority Leve Grind Window			window or mode name
+9d7ce95aaa	ChilledLeves/Ui/SettingsWindow.cs	135	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 351ca243d8	ChilledLeves/Ui/SettingsWindow.cs	143	translate	P1	Allowances: {0}/100 | Next in: {1:hh\\:mm\\:ss}	Allowances=受理限額#Addon:456:0	受理限額：{0}/100 | 下次增加：{1:hh\\:mm\\:ss}	
 c5d1f4e6cb	ChilledLeves/Ui/SettingsWindow.cs	154	translate	P1	Amount of Accepted Leves: {0}	Leves=理符任務#Addon:8337:0	已接受的理符任務數量：{0}	
 21a9cf2e72	ChilledLeves/Ui/SettingsWindow.cs	160	internal-id	-				
@@ -775,7 +775,7 @@ a6627a0c7e	ChilledLeves/Ui/WorkListUi.cs	499	external-schema	-	Items : \n	Items=
 bcc341a7f8	ChilledLeves/Ui/WorkListUi.cs	531	log	-	Worklist copied to clipboard for Artisan			
 4e9e0f8ea4	ChilledLeves/Ui/WorkListUi.cs	539	translate	P1	Need Navmesh Installed	!Need=需求#Addon:390:0	需要安裝 Navmesh	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
 cfd8739116	ChilledLeves/Ui/WorkListUi.cs	563	translate	P1	Main Window		主視窗	
-d704ae500e	ChilledLeves/Ui/WorkListUi.cs	564	preserve	-	Priority Leve Grind Window			window or mode name
+d704ae500e	ChilledLeves/Ui/WorkListUi.cs	564	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 8454aebbc2	ChilledLeves/Ui/WorkListUi.cs	572	internal-id	-	vnavmesh			
 00756c1dfc	ChilledLeves/Ui/WorkListUi.cs	577	preserve	-	https://puni.sh/api/repository/veyn			
 331912b075	ChilledLeves/Ui/WorkListUi.cs	578	translate	P1	Copied to Clipboard		已複製到剪貼簿	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
@@ -786,10 +786,10 @@ b7985a4962	ChilledLeves/Ui/WorkListUi.cs	595	internal-id	-	vnavmesh
 3e6340ef18	ChilledLeves/Ui/WorkListUi.cs	597	translate	P1	Start		開始	
 8767aac166	ChilledLeves/Ui/WorkListUi.cs	607	translate	P1	Stop		停止	
 8e14160416	ChilledLeves/Ui/WorkListUi.cs	613	translate	P1	Main Window		主視窗	
-6c3ef0307f	ChilledLeves/Ui/WorkListUi.cs	620	preserve	-	Priority Leve Grind Window			window or mode name
+6c3ef0307f	ChilledLeves/Ui/WorkListUi.cs	620	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 ac6f7c1326	ChilledLeves/Ui/WorkListUi.cs	629	translate	P1	Allowances: {0}/100 | Next in: {1:hh\\:mm\\:ss}	Allowances=受理限額#Addon:456:0	受理限額：{0}/100 | 下次增加：{1:hh\\:mm\\:ss}	
 e7586bab76	ChilledLeves/Ui/WorkListUi.cs	648	translate	P1	Main Window		主視窗	
-ddbe30220b	ChilledLeves/Ui/WorkListUi.cs	649	preserve	-	Priority Leve Grind Window			window or mode name
+ddbe30220b	ChilledLeves/Ui/WorkListUi.cs	649	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 4ee5541774	ChilledLeves/Ui/WorkListUi.cs	657	internal-id	-	vnavmesh			
 1ecd67122e	ChilledLeves/Ui/WorkListUi.cs	662	preserve	-	https://puni.sh/api/repository/veyn			
 690b269442	ChilledLeves/Ui/WorkListUi.cs	663	translate	P1	Copied to Clipboard		已複製到剪貼簿	wrapped at use: ChilledLeves/Ui/WorkListUi.cs:575 and :660 compared in code; translated where the button draws it
@@ -800,7 +800,7 @@ a5c47ea544	ChilledLeves/Ui/WorkListUi.cs	680	internal-id	-	vnavmesh
 8c9d331cde	ChilledLeves/Ui/WorkListUi.cs	682	translate	P1	Start		開始	
 0164d9aef5	ChilledLeves/Ui/WorkListUi.cs	692	translate	P1	Stop		停止	
 b55eb4be93	ChilledLeves/Ui/WorkListUi.cs	697	translate	P1	Main Window		主視窗	
-c28bb9a883	ChilledLeves/Ui/WorkListUi.cs	704	preserve	-	Priority Leve Grind Window			window or mode name
+c28bb9a883	ChilledLeves/Ui/WorkListUi.cs	704	translate	P1	Priority Leve Grind Window	!Leve=理符任務#Addon:8337:0	優先刷理符視窗	
 e1ab927afb	ChilledLeves/Ui/WorkListUi.cs	713	translate	P1	Allowances: {0}/100 | Next in: {1:hh\\:mm\\:ss}	Allowances=受理限額#Addon:456:0	受理限額：{0}/100 | 下次增加：{1:hh\\:mm\\:ss}	
 513a84579f	ChilledLeves/Ui/WorkListUi.cs	726	translate	P1	Amount of Accepted Leves: {0}	Leves=理符任務#Addon:8337:0	已接受的理符任務數量：{0}	
 db5233cb71	ChilledLeves/Ui/WorkListUi.cs	734	internal-id	-				

@@ -54,6 +54,12 @@ internal static class Loc
         return suffix < 0 ? translated : translated + english[suffix..];
     }
 
+    public static string Label(string english)
+    {
+        var translated = T(english);
+        return ReferenceEquals(translated, english) || translated == english ? english : translated + "###" + english;
+    }
+
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
 

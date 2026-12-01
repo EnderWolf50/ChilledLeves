@@ -20,6 +20,7 @@ The reference fork's six commits since the base were reviewed and not ported:
 
 The base was searched for Taiwan failure patterns. No plugin code switches on `ClientLanguage` or reads an English sheet. Leve and quest names come from the client-language `Leve` and `Quest` sheets and are compared with addon text, and dialogs are answered by callback index, not by matching game text. Nothing there shows a failure on the Taiwan client, so the remaining assumptions are listed under Runtime verification.
 - Traditional Chinese gap round (2026-12-01): `ChilledLeves/Ui/WorkListUi.cs` opened the `Import Confirmation` and `Clipboard Import Confirmation` modals with English IDs but began them with `Loc.T(...)`, so with Dalamud's language `tw` the confirmation never appeared and import could not be confirmed. Both `BeginPopupModal` calls take the English ID again; the modals have no title bar, so nothing visible changes. The catalog has 303 entries.
+- Traditional Chinese kept-English decisions (2026-12-01): localized `Priority Leve Grind` (`優先刷理符`) and `Priority Leve Grind Window` (`優先刷理符視窗`) in `ChilledLeves/Localization/zh-TW.json`, wrapped the GatherModeUi window title (`GatherModeUi.cs`) and navigation buttons (`SettingsWindow.cs`, `WorkListUi.cs`, using `Loc.Label` for button IDs; added `Loc.Label` to `ChilledLeves/Loc.cs`). Left command arguments `settings` and `stop` in `/chilledleves` help (`ChilledLeves.cs:79`) English because the command parser matches those literal tokens.
 
 ## Build and package
 
@@ -46,6 +47,8 @@ Signature scan (`scripts/sigscan.py` in the home repository, against the Taiwan 
 Confirmed in game: none.
 
 Pending for the gap round: with Dalamud's language `tw`, import a worklist from a file and from the clipboard and check the confirmation dialog appears and imports; repeat with English.
+
+Pending for kept-English decisions: with Dalamud's language `tw`, check the Main window button (`開啟優先刷理符`), navigation buttons in Settings and Worklist (`優先刷理符視窗`), and the Priority Leve Grind window title (`優先刷理符視窗 <version>`); switch to English and verify the original English returns.
 
 Pending in the Taiwan client:
 

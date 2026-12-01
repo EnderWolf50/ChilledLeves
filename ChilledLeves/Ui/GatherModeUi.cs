@@ -13,7 +13,7 @@ namespace ChilledLeves.Ui;
 internal class GatherModeUi : Window
 {
     public GatherModeUi() :
-        base($"Priority Leve Grind Window {P.GetType().Assembly.GetName().Version} ###GatherModeWorkshopWindow")
+        base(Loc.F("Priority Leve Grind Window {0} ###GatherModeWorkshopWindow", P.GetType().Assembly.GetName().Version))
     {
         Flags = ImGuiWindowFlags.None;
         SizeConstraints = new()
