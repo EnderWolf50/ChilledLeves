@@ -833,7 +833,7 @@ c79ac0aa29	ChilledLeves/Ui/WorkListUi.cs	950	internal-id	-	ImportExportTabs
 e49052723f	ChilledLeves/Ui/WorkListUi.cs	953	translate	P1	Active Worklist	worklist=工作清單#glossary	目前的工作清單	
 2b97886f78	ChilledLeves/Ui/WorkListUi.cs	960	translate	P1	Saved Worklists		已儲存的工作清單	
 fca848c335	ChilledLeves/Ui/WorkListUi.cs	967	translate	P1	Import		匯入	
-064dbceb95	ChilledLeves/Ui/WorkListUi.cs	983	translate	P1	Import Confirmation		匯入確認	
+064dbceb95	ChilledLeves/Ui/WorkListUi.cs	983	internal-id	-	Import Confirmation			popup ID shared with OpenPopup; the modal has NoTitleBar
 0f316b8235	ChilledLeves/Ui/WorkListUi.cs	987	translate	P1	This will replace your current worklist. Are you sure?	worklist=工作清單#glossary	這會取代目前的工作清單。確定嗎？	
 87cfd1da4e	ChilledLeves/Ui/WorkListUi.cs	991	translate	P1	Importing: {0} ({1} items)		匯入中：{0}（{1} 個項目）	
 2007f11308	ChilledLeves/Ui/WorkListUi.cs	1005	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
@@ -841,7 +841,7 @@ ddb12f6c66	ChilledLeves/Ui/WorkListUi.cs	1014	translate	P1	Import		匯入
 d3c54a30d4	ChilledLeves/Ui/WorkListUi.cs	1030	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	
 6f376c10d8	ChilledLeves/Ui/WorkListUi.cs	1039	translate	P1	Import		匯入	
 f5d31a8ebd	ChilledLeves/Ui/WorkListUi.cs	1056	internal-id	-	Import Confirmation			
-e8eca57178	ChilledLeves/Ui/WorkListUi.cs	1061	translate	P1	Clipboard Import Confirmation		剪貼簿匯入確認	
+e8eca57178	ChilledLeves/Ui/WorkListUi.cs	1061	internal-id	-	Clipboard Import Confirmation			popup ID shared with OpenPopup; the modal has NoTitleBar
 57718ba9fb	ChilledLeves/Ui/WorkListUi.cs	1065	translate	P1	This will replace your current worklist with data from clipboard. Continue?	worklist=工作清單#glossary	這會以剪貼簿的資料取代目前的工作清單。要繼續嗎？	
 1ce340549b	ChilledLeves/Ui/WorkListUi.cs	1069	translate	P1	Importing: {0} ({1} items)		匯入中：{0}（{1} 個項目）	
 8b7577b869	ChilledLeves/Ui/WorkListUi.cs	1083	translate	P1	Cancel	Cancel=取消#Addon:2:0	取消	

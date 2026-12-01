@@ -19,6 +19,7 @@ The reference fork's six commits since the base were reviewed and not ported:
 - Behaviour change (`70db34a`, "Guard vnavmesh IPC startup race"): wraps vnavmesh IPC in `SafeWrapper.AnyException` and gates the Start buttons on vnavmesh reporting ready rather than installed. It is not specific to the Taiwan client, so it was skipped.
 
 The base was searched for Taiwan failure patterns. No plugin code switches on `ClientLanguage` or reads an English sheet. Leve and quest names come from the client-language `Leve` and `Quest` sheets and are compared with addon text, and dialogs are answered by callback index, not by matching game text. Nothing there shows a failure on the Taiwan client, so the remaining assumptions are listed under Runtime verification.
+- Traditional Chinese gap round (2026-12-01): `ChilledLeves/Ui/WorkListUi.cs` opened the `Import Confirmation` and `Clipboard Import Confirmation` modals with English IDs but began them with `Loc.T(...)`, so with Dalamud's language `tw` the confirmation never appeared and import could not be confirmed. Both `BeginPopupModal` calls take the English ID again; the modals have no title bar, so nothing visible changes. The catalog has 303 entries.
 
 ## Build and package
 
@@ -43,6 +44,8 @@ Signature scan (`scripts/sigscan.py` in the home repository, against the Taiwan 
 ## Runtime verification
 
 Confirmed in game: none.
+
+Pending for the gap round: with Dalamud's language `tw`, import a worklist from a file and from the clipboard and check the confirmation dialog appears and imports; repeat with English.
 
 Pending in the Taiwan client:
 
